@@ -8,7 +8,7 @@ modId = "gg_guide"
 version = "1.0.10"
 displayName = "Gears & Grimoires: Guide"
 displayURL = "https://github.com/DilutedReality/Gear-s-Grimoires-Guide"
-authors = "Gears & Grimoires"
+authors = "DilutedReality"
 displayTest = "IGNORE_ALL_VERSION"
 description = '''
 The Gears & Grimoires Guide (players' games only, not needed on the server): press ' (apostrophe) or the Guide

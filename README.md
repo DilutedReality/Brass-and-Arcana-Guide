@@ -21,7 +21,7 @@ The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack c
 
 In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap.
 
-The key layout is made for Gears & Grimoires. In another pack it gives new default keys only to mods of this pack that are installed.
+The key layout is made for the Gears & Grimoires modpacks. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours.
 
 ## Requirements
 - Minecraft 1.21.1 with NeoForge 21.1.
