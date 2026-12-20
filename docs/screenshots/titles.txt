@@ -1,0 +1,4 @@
+# Image titles for the CurseForge Images tab (file | title | description). The description is also the picture's caption in the GitHub README.
+1-welcome.jpg | The guide | The guide opens on its welcome page: sections and topics on the left, the page on the right.
+2-search.jpg | Search | Searching for "ignitium" finds every page that mentions it.
+3-airships.jpg | A page | A page with steps: building your first airship.

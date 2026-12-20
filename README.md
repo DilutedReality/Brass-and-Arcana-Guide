@@ -1,0 +1,65 @@
+<p align="center"><img src="docs/logo.png" width="160" alt=""></p>
+
+# Gears & Grimoires: Guide
+
+**The in-game guide of the Gears & Grimoires modpack: press ' for a searchable guide to the pack's mods.**
+
+Gears & Grimoires has over 200 mods. This guide puts what a player needs to know in one place: how to build an airship, which Cataclysm metals work as Tinkers materials, what the pack changed and which key does what. Open it anywhere, type a word, and the matching pages show up.
+
+## What it does
+- **45 pages in 9 sections:** Getting Started, Create & Machines, Airships & Sailing, Tinkers' Construct, Magic, Bosses & Combat, Food & Farming, World & Exploration, and Storage & Everyday Tools.
+- **Search:** type in the box at the top left. Enter opens the top result.
+- **Open it anywhere:** press ' (apostrophe), or use the Guide button in the pause menu. The key can be changed in Controls.
+- **See also:** each page links to related pages, and some link to a mod's own web pages.
+- **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once; a key you change later stays yours.
+- **Siege machines keep their keys:** while you ride a Medieval Siege Machines machine, F and I go to the machine only. Before, firing or opening it also swapped your hands or used Tinkers' leggings.
+
+## For other modpacks
+The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack can replace them with your own pack's guide. The file has two lists:
+- `categories`: `id`, `name` and `color` (hex, for example `"FFC857"`).
+- `entries`: `id`, `category`, `title`, `keywords` (extra search words), `text` (the page's lines) and `see` (ids of related pages).
+
+In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap.
+
+The key layout is made for Gears & Grimoires. In another pack it gives new default keys only to mods of this pack that are installed.
+
+## Requirements
+- Minecraft 1.21.1 with NeoForge 21.1.
+- Players' games only: it is not needed on the server.
+- No other mod is required.
+
+## Tested with
+NeoForge 21.1.265, with no other mods and with the whole Gears & Grimoires pack.
+
+## Credits
+Made for the Gears & Grimoires modpack. MIT licence.
+
+## Pictures
+The guide opens on its welcome page: sections and topics on the left, the page on the right.
+
+![](docs/screenshots/1-welcome.jpg)
+
+Searching for "ignitium" finds every page that mentions it.
+
+![](docs/screenshots/2-search.jpg)
+
+A page with steps: building your first airship.
+
+![](docs/screenshots/3-airships.jpg)
+
+## Bug reports
+Please report problems in the [issues](https://github.com/DilutedReality/Gear-s-Grimoires-Guide/issues): say what you did, and add your `latest.log`. A mistake on a page counts too: name the page.
+
+## The source
+The mod's code is in `src/main/java/gg/guide`:
+- `GgGuide`: the mod's entry point. It only loads in players' games.
+- `GuideClient`: the Open Guide key and the Guide button in the pause menu.
+- `GuideData`: reads `assets/gg_guide/guide/guide.json` through the game's resources, so a resource pack can replace it, and searches it.
+- `GuideScreen`: the screen, with the search box and topic list on the left and the page on the right.
+- `KeybindDefaults`: the pack's key layout. It sets new default keys for the listed mods and moves each key once, only if the player never changed it. Moved keys are remembered in `config/gg_compat_fixes-keybinds.txt`.
+- `SiegeMountKeys`: while riding a Medieval Siege Machines machine, F and I go to the machine only.
+
+The pages are in `src/main/resources/assets/gg_guide/guide/guide.json`.
+
+## Building
+There is no Gradle build in this repository yet. The jar is compiled with `javac --release 21` against Minecraft 1.21.1 with Mojang's names and NeoForge 21.1 (the classes of a NeoForge development setup). It needs no other mod to compile. The classes and `src/main/resources` are then packed into a jar whose manifest has `Implementation-Title: gg_guide` and the version from `neoforge.mods.toml`.

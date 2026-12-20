@@ -1,0 +1,813 @@
+{
+  "categories": [
+    { "id": "start",   "name": "Getting Started",          "color": "FFC857" },
+    { "id": "tech",    "name": "Create & Machines",        "color": "D9A441" },
+    { "id": "sky",     "name": "Airships & Sailing",       "color": "66D9EF" },
+    { "id": "tinkers", "name": "Tinkers' Construct",       "color": "6EC1FF" },
+    { "id": "magic",   "name": "Magic",                    "color": "C38BFF" },
+    { "id": "combat",  "name": "Bosses & Combat",          "color": "FF5C5C" },
+    { "id": "food",    "name": "Food & Farming",           "color": "9BE564" },
+    { "id": "world",   "name": "World & Exploration",      "color": "7FD1AE" },
+    { "id": "qol",     "name": "Storage & Everyday Tools", "color": "E0C097" }
+  ],
+  "entries": [
+    {
+      "id": "welcome", "category": "start", "title": "Welcome to Gears & Grimoires",
+      "keywords": ["start", "help", "begin", "guide", "new", "first"],
+      "text": [
+        "A medieval world of brass machines, airships, sailing ships, spell books and huge bosses.",
+        "Type in the search box at the top-left to find anything - try \"airship\", \"ignitium\", \"sail\" or \"backpack\".",
+        "# How to learn any mod in-game",
+        "- JEI (the item list beside your inventory): hover an item, press R for how to make it, U for what it is used in.",
+        "- Create, Aeronautics and sailing blocks: hover the item and hold W to watch a Ponder scene that shows exactly how it works.",
+        "- Jade: look at a block or mob and the box at the top of the screen says what it is and which mod it is from.",
+        "- Some mods have their own book: Tinkers (Materials and You), Ars Nouveau (Worn Notebook), Trickster. Find them in JEI.",
+        "- This guide: press ' (apostrophe) anywhere, or the ✦ Guide button in the pause menu."
+      ],
+      "see": ["progression", "keys", "pack-changes"]
+    },
+    {
+      "id": "progression", "category": "start", "title": "Suggested Progression",
+      "keywords": ["progress", "progression", "order", "tier", "what next", "roadmap", "early game", "late game"],
+      "text": [
+        "There is no fixed path - this is just a route that unlocks things in a sensible order.",
+        "# 1. Settle in",
+        "- Farmer's Delight: a Cooking Pot on a campfire or stove and a Cutting Board. Cooked meals keep you fed far longer.",
+        "- Seasons change which crops grow, so plant what the season allows (check the crop's tooltip).",
+        "- A Leather Backpack for extra carrying space.",
+        "# 2. First machines and tools",
+        "- Create: andesite alloy, a water wheel, then a millstone, press and encased fan. Hold W over everything.",
+        "- Tinkers: Part Builder and Tinker Station for flint/stone tools, then build a Smeltery for metal tools.",
+        "# 3. Brass and magic",
+        "- Create brass (copper + zinc in a heated mixer) unlocks funnels, tunnels, mechanical arms and trains.",
+        "- Ars Nouveau: Worn Notebook, Novice Spell Book, then Source gems and a Scribe's Table to learn new glyphs.",
+        "# 4. Take to the air and sea",
+        "- A small hot air balloon or a sailboat. Learn lift, thrust and wind before building big.",
+        "- Arm your craft with Big Cannons, Ars spell turrets or a mounted potato cannon.",
+        "# 5. Bosses",
+        "- Cataclysm bosses drop metals (Ignitium, Witherite, Cursium...) for the best Tinkers tools and armor and the strongest backpack upgrades."
+      ],
+      "see": ["create-basics", "airships", "cataclysm"]
+    },
+    {
+      "id": "keys", "category": "start", "title": "Useful Keys & Controls",
+      "keywords": ["key", "keys", "controls", "keybind", "hotkey", "button", "bind"],
+      "text": [
+        "These are the pack's default keys, picked so mods do not fight over the same key. Change any of them in Options > Controls > Key Binds (there is a search bar).",
+        "# Everyday",
+        "- ' (apostrophe): this guide.",
+        "- R / U over an item: recipes / uses. Hold W over a Create item: Ponder.",
+        "- B: open your backpack. G: accessories (Curios).",
+        "- Shift + right-click with an empty hand: pick up a chest (with its contents) or an animal (Carry On).",
+        "# Magic",
+        "- C: Ars Nouveau spell book. V: spell wheel. Z / X: previous / next spell.",
+        "- ; (semicolon): Trickster - take hat. F6: Trickster - edit the held spell.",
+        "# Combat & abilities",
+        "- . (period): Cataclysm weapon ability. F7 / F8 / F9: Cataclysm helmet / chestplate / boots ability.",
+        "- \\ (backslash): Alex's Caves special ability.",
+        "- - (minus): Tinkers helmet ability. I: Tinkers leggings ability.",
+        "# Movement & camera",
+        "- ParCool: N crawl, R dodge / roll / wall-run (depends on what you are doing), hold right-click to grab ledges. Fast run uses your sprint key. Ctrl + P turns ParCool on/off, Alt + P opens its settings.",
+        "- Right Alt: free look. Home: swap shoulder. F12: shoulder camera on/off.",
+        "- On a Create seat: F4 third person, Alt + [ and Alt + ] zoom.",
+        "# Siege machines (while riding one)",
+        "- F: fire or use the machine. I: the machine's inventory (ammo). Space: climb a siege ladder. Shift: get off.",
+        "- While you ride a machine, F and I only work the machine - your offhand and Tinkers leggings are left alone.",
+        "# Maps, ships & building",
+        "- M: world map. U: waypoints. ` (grave): new waypoint. = : bigger minimap. Insert: minimap settings.",
+        "- Y: use an Aeronautics remote worn in an accessory slot.",
+        "- Delete: Aeronautics rotate mode. End: Big Cannons pitch mode. Left Alt: Create toolbox and tool menus.",
+        "- Loconautics trains: , (comma) casing picker, Left Alt variant picker, Tab rotate what you are holding."
+      ],
+      "see": ["welcome", "helpers", "siege"]
+    },
+    {
+      "id": "pack-changes", "category": "start", "title": "What's Different in This Pack",
+      "keywords": ["compat", "compatibility", "cross mod", "crossmod", "integration", "custom", "pack changes", "different", "changed"],
+      "text": [
+        "Some mods were linked together or changed for this pack:",
+        "- Cataclysm boss metals are Tinkers smeltery materials for tools AND armor.",
+        "- Create mixers can make Tinkers alloys, and Create crushing wheels process cobalt ore.",
+        "- A Tinkers dagger works as a Farmer's Delight knife.",
+        "- The two strongest Ars backpack upgrades need boss metal.",
+        "- Tinkers slime islands are back: sky, earth and clay islands in the Overworld, blood islands in the Nether, ender islands in the End.",
+        "- Storms, tornadoes and tsunamis never break blocks, flatten crops or start fires, and heatwaves never dry up your ponds or farm water. (Cold weather can still freeze water and warm weather melts ice.)",
+        "- While you ride a siege machine, its F and I keys only work the machine.",
+        "- Duplicate metals from different mods are merged into one item each, so they all stack.",
+        "- Teleporting from the map is off - travel is part of the adventure."
+      ],
+      "see": ["compat-cataclysm-tinkers", "compat-create-tinkers", "compat-dagger-knife", "compat-ars-backpacks", "compat-slime-islands", "weather", "siege"]
+    },
+
+    {
+      "id": "create-basics", "category": "tech", "title": "Create: Getting Started",
+      "keywords": ["create", "rotation", "stress", "su", "shaft", "cog", "cogwheel", "water wheel", "windmill", "andesite", "andesite alloy", "ponder", "kinetic", "goggles", "fan", "press", "millstone", "mixer"],
+      "text": [
+        "Create is about rotation. Power sources spin shafts and cogwheels, and machines turn that rotation into work.",
+        "# Power",
+        "- Hand Crank: tiny, for testing. Water Wheel / Large Water Wheel: place in flowing water - the easiest early power.",
+        "- Windmill Bearing + sails: big power from wind. Steam Engine: a fluid tank boiler heated by Blaze Burners - the strongest.",
+        "- Every machine costs stress (SU). If a network asks for more than its sources give, everything on it stops. Engineer's Goggles show stress and speed.",
+        "# First machines",
+        "- Andesite Alloy (andesite + iron nuggets) makes shafts, cogwheels, casings and most early parts.",
+        "- Millstone: grinds ores and crops. Mechanical Press: plates and compacting (with a Basin).",
+        "- Encased Fan: blowing through water washes items, through lava smelts them, through fire smokes them, through soul fire haunts them - all in bulk.",
+        "- Mechanical Mixer + Basin: alloys and mixed recipes. Put a Blaze Burner under the Basin for heated recipes.",
+        "- Belts and Chutes move items. Mechanical Drill, Saw and Harvester work while moving on a contraption.",
+        "# Brass and beyond",
+        "- Brass (copper + zinc in a heated mixer) unlocks Brass Funnels and Tunnels, Mechanical Arms, Smart Chutes and Precision Mechanisms.",
+        "- Precision Mechanisms come from Sequenced Assembly and lead to trains and other advanced parts.",
+        "- Packagers, Frogports and Stock Keepers let you send items around your base as packages and order from a shop-style menu.",
+        "Hold W over any Create item - Ponder is the best way to learn Create."
+      ],
+      "see": ["create-addons", "trains", "compat-create-tinkers"]
+    },
+    {
+      "id": "create-addons", "category": "tech", "title": "Create Add-ons",
+      "keywords": ["copycat", "copycats", "enchantment industry", "liquid experience", "xp", "interiors", "chair", "seat", "sofa", "slice and dice", "dragons plus", "dye", "dragon breath", "addon", "deco", "create deco", "industrial iron", "catwalk", "window", "bars", "lamp", "hull", "decoration"],
+      "text": [
+        "- Copycats+ / Extra Copycats: copycat blocks (slabs, steps, slopes, panels...) take the look of any block you put in them. Great for detailed builds and light ship hulls.",
+        "- Create Enchantment Industry: turn experience into liquid, store it in tanks and use it to enchant and copy enchanted books automatically.",
+        "- Create: Interiors: chairs, sofas and seats that fit Create's style - and you can sit on them while a train or ship moves.",
+        "- Create: Dragons Plus: more fan processing (dyeing with liquid dye, ending with dragon's breath) and extra fluid tools.",
+        "- Create Slice & Dice: a machine that uses knives and cooking to automate Farmer's Delight recipes.",
+        "- Create: Deco: industrial building blocks - metal bricks, sheet-metal walls, windows, bars, doors, catwalks, lamps, hull blocks and supports in andesite, brass, copper, zinc and industrial iron. Craft Create's Industrial Iron Block into 9 industrial iron ingots. Many ship and train schematics use these blocks.",
+        "Every add-on block has JEI recipes (R) and most have Ponder scenes (hold W)."
+      ],
+      "see": ["create-basics", "big-cannons", "farmers-delight"]
+    },
+    {
+      "id": "big-cannons", "category": "tech", "title": "Create Big Cannons",
+      "keywords": ["big cannons", "cannon", "cannons", "artillery", "shell", "powder charge", "autocannon", "cannon mount", "cast iron", "bronze", "steel", "nethersteel", "breech", "mortar", "grapeshot"],
+      "text": [
+        "Build real artillery for castles, walls and warships.",
+        "# Building a cannon",
+        "- A cannon is a line of parts: a breech or end at the back, a chamber, then barrels. Longer barrels and more powder = longer range.",
+        "- Parts come in cast iron, bronze, steel and nethersteel - stronger metals take more powder before they burst.",
+        "- Simple parts are cast: build a Cannon Cast in a basin foundry and pour molten metal. Strong steel cannons are built up with a Cannon Builder and bored out with a Cannon Drill.",
+        "- Put the cannon on a Cannon Mount and power the mount with rotation to aim. End switches to pitch mode.",
+        "# Loading and firing",
+        "- Load Powder Charges first, then a projectile (solid shot, AP shell, HE shell, grapeshot, fluid shell...).",
+        "- Fire with a redstone signal to the mount.",
+        "- Too many charges for the cannon's metal can make it burst - check the cannon part tooltips.",
+        "# Autocannons",
+        "- Smaller, rapid-fire guns that use Autocannon Cartridges. Good for airships and anti-air.",
+        "Cannons work on moving contraptions, so you can mount them on ships and airships."
+      ],
+      "see": ["airships", "create-basics"]
+    },
+    {
+      "id": "trains", "category": "tech", "title": "Trains (Create, Steam 'n' Rails, Loconautics)",
+      "keywords": ["train", "rail", "track", "station", "steam n rails", "railways", "bogey", "signal", "conductor", "monorail", "schedule", "loconautics", "derail", "physics train"],
+      "text": [
+        "# Making a train",
+        "- Lay Train Track, then place a Train Station beside it.",
+        "- Place Train Casing on the track to make bogeys, build the train on top, add Train Controls, and assemble it at the station.",
+        "- Drive it yourself with the controls, or give it a Schedule (stations to visit, how long to wait) and it runs on its own.",
+        "- Train Signals split the line into sections so several trains do not crash into each other.",
+        "# Steam 'n' Rails adds",
+        "- Track in many wood types, plus narrow gauge, wide gauge and monorail.",
+        "- More bogey styles, smokestacks, couplers, semaphores and track switches.",
+        "- Conductors: little helpers that can ride trains and flip switches.",
+        "# Physics trains (Loconautics)",
+        "- Every train car is a real physics body, like an airship: it has weight and momentum, can bump into things, and can derail if it hits an obstacle or takes a curve badly.",
+        "- Trains can cross portals and carry other physics builds (even a small airship on a flatcar).",
+        "- Loconautics is a new beta mod - if a train does something strange, note what happened and where.",
+        "Hold W over train parts for step-by-step Ponder scenes."
+      ],
+      "see": ["create-basics"]
+    },
+    {
+      "id": "offroad", "category": "tech", "title": "Cars, Carts & Tunnel Borers",
+      "keywords": ["car", "cars", "vehicle", "offroad", "wheel", "tire", "wheel mount", "borehead", "tunnel", "drill", "rover", "tank"],
+      "text": [
+        "Create Offroad lets you build land vehicles the same way as airships (see Airships: The Basics).",
+        "- Wheel Mount + a tire (Small, normal, Large or Monstrous) makes a wheel. Bigger tires handle rough ground better.",
+        "- Power, steering and braking are shown in the Wheel Mount Ponder scene (hold W).",
+        "- Borehead Bearing + Rock Cutting Wheel: a huge rotating cutter for digging tunnels.",
+        "Vehicles have real weight and physics, so heavy ones need more power and bigger tires."
+      ],
+      "see": ["airships", "airship-controls"]
+    },
+
+    {
+      "id": "airships", "category": "sky", "title": "Airships: The Basics",
+      "keywords": ["airship", "ship", "fly", "flying", "aeronautics", "simulated", "physics", "physics assembler", "glue", "super glue", "honey glue", "assemble", "vessel", "balloon", "lift"],
+      "text": [
+        "Create Aeronautics lets you build ships out of blocks that fly with real physics - weight, lift, thrust and wind all matter.",
+        "# 1. Assemble",
+        "- Build your craft, then use Super Glue or Honey Glue to select all its blocks (blocks touching at edges count too).",
+        "- Place a Physics Assembler on it, hold right-click and pull the lever. Your build is now a moving Simulated Contraption that you can walk on and use.",
+        "- Any Physics Assembler can take it apart again. Pieces that get cut off become their own contraption; a Slime Ball merges two together.",
+        "- Blocks have weights: some are light, some super heavy, some slippery or fragile. Wool and copycats are light; stone and metal are heavy.",
+        "# 2. Lift",
+        "- Hot air balloon: build an airtight balloon from Hot Air Envelope blocks and put a Hot Air Burner under it. Power the burner with redstone - more signal = more hot air = more lift. A bigger balloon can lift more.",
+        "- Shafts through a balloon must be Envelope Encased Shafts to keep it airtight. Blocks inside the balloon take up its space.",
+        "- Levitite: pour Levitite Blend and heat it to crystallize it. Enough Levitite keeps a craft floating, but cannot make it climb - you still need lift or thrust for that.",
+        "# 3. Thrust",
+        "- A Propeller Bearing with at least 2 sail-like blocks attached is a propeller. More sails = more thrust. Reverse the spin (or use a wrench) to reverse thrust.",
+        "- Wooden and Andesite Propellers are ready-made. Smart Propellers tilt to try to face up.",
+        "- Gyroscopic Propeller Bearings keep the propeller upright - use them for helicopters and to steady top-heavy ships.",
+        "- Propellers push less the higher you go (thinner air) and the faster you already fly.",
+        "Start small and light. Hold W over every Aeronautics block for its Ponder scene."
+      ],
+      "see": ["airship-controls", "wind", "sailing", "big-cannons"]
+    },
+    {
+      "id": "airship-controls", "category": "sky", "title": "Airships: Controls, Power & Sensors",
+      "keywords": ["steering wheel", "throttle", "throttle lever", "portable engine", "engine", "sensor", "altitude", "velocity", "gimbal", "navigation table", "docking", "docking connector", "rope winch", "aviator", "goggles", "drag", "aerodynamics", "swivel bearing", "steam vent"],
+      "text": [
+        "# Steering and speed",
+        "- Steering Wheel: hold right-click and move the mouse to turn it (sneak snaps to 45°). It gives rotation you can send to rudders, swivel bearings or propellers.",
+        "- Throttle Lever: right-click and drag to set an exact redstone strength - perfect for burners and engines.",
+        "- Swivel Bearing: turns a part of your ship (like a propeller pod) while still passing rotation through.",
+        "# Power on board",
+        "- Portable Engine: a compact power source to carry on your ship.",
+        "- Steam Vent: lets the spare steam of a Create boiler push your ship as thrust.",
+        "# Sensors and navigation",
+        "- Altitude Sensor (air pressure / height), Velocity Sensor, Gimbal Sensor (tilt) and Optical/Laser Sensors give redstone signals - use them to build autopilots and auto-levelling.",
+        "- Navigation Table: put in a navigation item and it sends a redstone signal toward the destination - stronger when you face it.",
+        "- Aviator's Goggles show extra information about your ship's parts.",
+        "# Docking and cargo",
+        "- Docking Connectors lock two ships (or a ship and a dock) together. Once docked, items and fluids can move across.",
+        "- Rope Winch and Rope Connectors: lower and raise loads on ropes.",
+        "# Shape matters",
+        "- Copycat Wings are light shaped blocks for wings and fins.",
+        "# Ropes and gear",
+        "- Hanging ropes can be climbed with an empty hand (Climbable Ropes). Rope Connectors can be thrown or fired from a mount to rig a line quickly.",
+        "- Aviator's Goggles also fit in an accessory slot (G). A Linked Typewriter worn as an accessory works as a remote - press Y."
+      ],
+      "see": ["airships", "wind"]
+    },
+    {
+      "id": "sailing", "category": "sky", "title": "Sailing Ships (Create: Atmospherics)",
+      "keywords": ["sail", "sails", "sailing", "boat", "ship", "mast", "yard", "sail loft", "cotton", "canvas", "keel", "rudder", "anchor", "winch", "fairlead", "flag", "captain", "windcatcher", "rigging", "rope", "waves", "float"],
+      "text": [
+        "Ships float, lean in the wind and ride the waves. Build a hull, assemble it like an airship, and sail it with real wind.",
+        "# Masts and sails",
+        "- Masts (andesite, copper or brass; small, medium or large) hold Yards, which hold sails.",
+        "- Cotton Sails are light, Canvas Sails are heavy-duty. Put one on a Yard for a quick square sail.",
+        "- The Sail Loft lets you draw and cut a sail of any shape: square, gaff, lateen, lug, junk or your own design. Fly it from a Mast Hoop.",
+        "- Mast Hoops hoist the sail and turn it to the wind, by hand or with rotation (one shaft hoists, one braces).",
+        "- Tarred Rope + Stay Fittings make stays between masts, which can carry staysails.",
+        "# Hull fittings",
+        "- Keel: a fin under the hull that stops the ship sliding sideways - you need one to sail against the wind.",
+        "- Rudder: steers in the water, turned by rotation (a Steering Wheel works well).",
+        "- Anchors: an Anchor Winch stores chain, which runs through a Fairlead to a Small, Medium or Large Anchor.",
+        "- Flags show wind direction. The Captain's Hat works like Engineer's Goggles.",
+        "# Wind power on land",
+        "- Windcatcher canvas can drive a ship or make rotation for Create machines.",
+        "- Cotton grows from Cotton Seeds - it loves a warm summer and does badly in the cold.",
+        "Hold W over each part for Ponder scenes."
+      ],
+      "see": ["wind", "airships", "sea"]
+    },
+    {
+      "id": "wind", "category": "sky", "title": "Wind, Storms & Flying Safely",
+      "keywords": ["wind", "gust", "storm", "push", "drift", "thermal", "updraft", "anemometer", "wind vane", "climate sensor", "forecast", "wind rider", "glider", "hang glider", "tornado", "gale", "hurricane"],
+      "text": [
+        "Wind is real and pushes everything that flies or sails.",
+        "- Wind is stronger the higher you go and out at sea, and comes in gusts.",
+        "- Warm ground makes thermals (rising air) and wind hitting hills makes ridge lift - free height for gliders and balloons.",
+        "- Storms, gales and hurricanes push ships much harder. Small, light ships can get thrown off course - fly higher, land, or wait it out.",
+        "# Reading the weather",
+        "- Anemometer: wind speed. Wind Vane: wind direction. Thermometer: temperature, with a redstone output.",
+        "- Climate Sensor: a weather station with live readings and a five-minute forecast, plus redstone for whatever you choose.",
+        "# Wind Rider",
+        "- A light hang glider. Ride thermals and updrafts to travel far without an engine."
+      ],
+      "see": ["airships", "sailing", "weather"]
+    },
+    {
+      "id": "sea", "category": "sky", "title": "The Ocean: Waves, Tides, Currents & Maelstroms",
+      "keywords": ["waves", "swell", "surf", "tide", "tides", "current", "currents", "ocean", "sea", "barometer", "sea almanac", "current locator", "anchor", "maelstrom", "whirlpool", "gyre", "rip current"],
+      "text": [
+        "The ocean is alive: waves, tides and currents all move your ship.",
+        "# Waves and tides (Create: Atmospherics)",
+        "- Wind builds the sea up over time. After a storm the swell keeps rolling for a while, even once the wind drops.",
+        "- Ships, boats, floating items and swimmers all ride the same waves you see. Near the shore, waves steepen and break as surf.",
+        "- Tides rise and fall by up to about a block (most at spring tide). Mind your docks.",
+        "# Currents (Sable Waves)",
+        "- Big slow ocean currents circle whole seas, rip currents pull away from beaches, and tidal currents rush through narrow channels.",
+        "- Riding a current saves time; fighting one costs speed. The Current Locator points out the nearest current.",
+        "- Anchors stop your ship drifting with the current while you're away.",
+        "# Maelstroms",
+        "- Rare whirlpools at sea that drag in ships, boats, items and swimmers. You get a warning when one forms - steer wide.",
+        "# Instruments",
+        "- Barometer: warns of changing weather. Sea Almanac: reference for the sea."
+      ],
+      "see": ["sailing", "wind", "submarines", "fishing"]
+    },
+    {
+      "id": "submarines", "category": "sky", "title": "Submarines & Diving (Create Deep Seas)",
+      "keywords": ["submarine", "deep seas", "diving", "dive", "ballast", "ballast tank", "pressure", "crush depth", "depth", "diving suit", "oxygen", "electrolyzer", "sonar", "airlock", "decompression", "abyss", "fathometer", "bends", "floater", "underwater mine"],
+      "text": [
+        "Create Deep Seas lets you build submarines the same way as airships: build a hull, glue it and assemble it.",
+        "# Sinking and rising",
+        "- Submarine Ballast Tanks: pump water in to sink, pump it out to rise. Engineer's Goggles show how full they are. Floaters keep a boat on the surface.",
+        "- Submarine Propellers push you underwater (four in a 2x2 square merge into one big propeller). Water Thrusters and a Rudder steer.",
+        "# Keeping the sea out",
+        "- The deeper you go, the harder water presses on the hull. Too deep and blocks crack. Pressure Goggles colour the blocks that are at their limit.",
+        "- Windows need Pressurized Glass (normal, copper or iron - stronger glass goes deeper).",
+        "- Air: an Electrolyzer and Oxygen Diffuser keep a sealed sub breathable. A Decompression Chamber is an airlock - flood it before opening the outer door deep down.",
+        "- Sonar, a Pressure Barometer and the Onboard Computer help you navigate. Underwater Mines and the Arresting Hook (with Steel Cable) are for naval fights and docking.",
+        "# Diving yourself (Crush Depth)",
+        "- Pressure hurts swimmers too: the bar above your hotbar shows your depth. Without protection it starts to hurt past about 120 m.",
+        "- The full Copper Diving Suit holds out to 280 m. A Copper Backtank in your inventory gives you air. Wear a Fathometer for floor and current readings.",
+        "- Come up slowly - rising too fast gives you the bends.",
+        "# The Abyss",
+        "- Deep Seas also adds The Abyss: a dark, hot deep-sea dimension with geothermal vents, burning sand and strange creatures like giant isopods and pelican eels. Go well equipped.",
+        "Look Deep Seas blocks up in JEI (search @create_submarine) and hold W where a Ponder scene is offered."
+      ],
+      "see": ["airships", "sea", "sailing"]
+    },
+    {
+      "id": "portals", "category": "sky", "title": "Portals",
+      "keywords": ["portal", "portals", "immersive", "nether portal", "end portal", "see through", "teleport ship"],
+      "text": [
+        "Nether and End portals work the normal way: step in, wait a moment, and you arrive on the other side.",
+        "Ships can't fly through portals: land or park next to the portal and walk through."
+      ],
+      "see": ["airships"]
+    },
+    {
+      "id": "parcool", "category": "sky", "title": "Parkour (ParCool)",
+      "keywords": ["parcool", "parkour", "climb", "vault", "wall run", "roll", "dodge", "slide", "stamina", "crawl", "ledge", "breakfall", "gloves", "traceur", "zipline", "grappling hook", "hook"],
+      "text": [
+        "ParCool lets you move like a free-runner. Every move works from the start - no unlocking needed. Moves use stamina (the bar appears while you use it). It works on moving airships and ships too.",
+        "# Moves",
+        "- Fast run: hold your sprint key. Also makes you swim faster.",
+        "- Vault: run at a low wall or fence and jump to hop over it.",
+        "- Wall jump: jump into a wall, then jump again off it.",
+        "- Wall run: sprint and jump along a wall. Horizontal wall run: hold R next to a wall in the air.",
+        "- Hang / climb: hold right-click near a ledge to grab it, then jump or climb up. Hold right-click against a wall while falling to slide down it.",
+        "- Breakfall / roll: press R just before you land to take less fall damage (it reduces fall damage only - no dodge protection).",
+        "- Dodge: tap R plus a direction to sidestep or jump back from an attack. The first moment of a dodge (about a third of a second) blocks most damage - time it right as a hit lands. Magic and other armor-ignoring damage still gets through.",
+        "- Crawl: N. Fits through 1-block gaps; sprint then crawl to slide.",
+        "# Gear",
+        "- Traceur's Gloves: without them, wall slides and some grabs hurt your hands.",
+        "- Traceur's Boots, Zipline Rope (hang on and ride it) and a Grappling Hook are also craftable - look them up in JEI.",
+        "# If moves stop working",
+        "- Ctrl + P turns ParCool on and off - you may have pressed it by accident.",
+        "- Alt + P opens ParCool's settings. Keys: Controls (search \"parcool\")."
+      ],
+      "see": ["keys", "combat-mods"]
+    },
+
+    {
+      "id": "tinkers-basics", "category": "tinkers", "title": "Tinkers' Construct: Getting Started",
+      "keywords": ["tinkers", "tool", "part builder", "tinker station", "tinkers anvil", "pattern", "modifier", "upgrade", "slot", "book", "materials and you", "repair"],
+      "text": [
+        "Tinkers tools are built from parts, and every material gives its own stats and a special trait. You build exactly the tool you want and keep upgrading it.",
+        "# First tools",
+        "- Read \"Materials and You\" (find it in JEI) - it lists every material and what it does.",
+        "- Make Patterns, then use the Part Builder: pattern + material (wood, stone, flint, bone...) = a tool part.",
+        "- Put the parts in a Tinker Station to assemble the tool. A Tinker's Anvil can build bigger tools.",
+        "# Upgrading",
+        "- Tools have modifier slots. Add items in the Tinker Station: for example redstone for mining speed, lapis for luck, quartz for sharpness.",
+        "- Tinkers tools never vanish - at 0 durability they just stop working until you repair them with their material in the Tinker Station.",
+        "- Swap parts later as you find better materials - the modifiers stay.",
+        "# Metal tools",
+        "- Metal parts are made by melting metal and casting it - see the Smeltery page."
+      ],
+      "see": ["tinkers-smeltery", "tinkers-armor", "compat-cataclysm-tinkers"]
+    },
+    {
+      "id": "tinkers-smeltery", "category": "tinkers", "title": "Smeltery, Melting & Casting",
+      "keywords": ["smeltery", "foundry", "melter", "casting", "cast", "seared", "scorched", "molten", "alloy", "faucet", "basin", "table", "grout", "drain", "tank"],
+      "text": [
+        "# Seared bricks",
+        "- Make Grout (sand, gravel and clay) and smelt it into Seared Bricks. Read \"Puny Smelting\" (in JEI) for the full walkthrough.",
+        "# Small start: the Melter",
+        "- A Seared Melter on a heater melts a little metal at a time. Good for your first casts.",
+        "# The Smeltery",
+        "- Build a hollow ring of Seared Bricks with a Smeltery Controller in the wall, a Seared Fuel Tank with lava, and a Seared Drain.",
+        "- Throw ores and metal in - it melts several at once.",
+        "- Put a Faucet on the drain and a Casting Table (for parts and ingots) or Casting Basin (for blocks) below it.",
+        "# Casts",
+        "- Pour gold over any tool part on a Casting Table to make a reusable gold cast of that shape, or use one-time sand casts.",
+        "# Alloys",
+        "- Different molten metals in the same smeltery mix into alloys automatically (bronze, rose gold, manyullyn...).",
+        "# The Foundry",
+        "- Made from Scorched Bricks (Nether grout). It gives bonus byproduct metals when melting ores. See \"Fantastic Foundry\" in JEI."
+      ],
+      "see": ["compat-create-tinkers", "compat-cataclysm-tinkers", "tinkers-basics"]
+    },
+    {
+      "id": "tinkers-armor", "category": "tinkers", "title": "Tinkers Armor",
+      "keywords": ["armor", "armour", "plate", "helmet", "chestplate", "leggings", "boots", "shield", "maille", "plating", "travelers", "slime suit", "slimelytra", "slimeskull"],
+      "text": [
+        "Tinkers armor is built and upgraded just like tools.",
+        "- Traveler's Gear (goggles, vest, pants, boots, shield): early armor made from copper and leather. Light and easy to make.",
+        "- Plate Armor (helmet, chestplate, leggings, boots, shield): metal plating + maille. Each plating metal gives its own armor trait.",
+        "- Slime Suit (Slimeskull, Slimelytra, Slimeshell, Slimeboots): special slime armor - the Slimelytra lets you glide.",
+        "Plating takes the material's armor trait, so boss metals make boss-tier armor (Ignitium = fire immunity, Cursium = magic protection...). Boss-metal plating is cast in the smeltery."
+      ],
+      "see": ["compat-cataclysm-tinkers", "tinkers-basics"]
+    },
+    {
+      "id": "compat-cataclysm-tinkers", "category": "tinkers", "title": "Cataclysm Metals as Tinkers Materials",
+      "keywords": ["cataclysm", "tinkers", "ignitium", "witherite", "cursium", "enderite", "black steel", "ancient metal", "boss metal", "material", "armor", "trait"],
+      "text": [
+        "All six Cataclysm boss metals are Tinkers smeltery metals: melt the ingots (or nuggets/blocks) and pour them into casts to make tool parts and armor plating. They do NOT work in the Part Builder.",
+        "# Heat needed",
+        "- Black Steel and Ancient Metal: 950° - a lava-fuelled smeltery is enough.",
+        "- Witherite, Ignitium, Cursium and Enderite: 1250° - fuel the smeltery or foundry with Blazing Blood.",
+        "# Traits",
+        "- Black Steel - diamond tier. Tool: Stalwart. Armor: Knockback Resistance.",
+        "- Ancient Metal - diamond tier. Tool: Dwarven (faster the deeper you are). Armor: Depth Protection.",
+        "- Witherite - netherite tier. Tool: Necrotic (heals you as you hit). Armor: Vital Protection.",
+        "- Ignitium - netherite tier. Tool: Fiery + Scorching (sets targets on fire, then hits burning targets harder). Armor: Fire Protection II + Fireborn (you never burn, and attackers catch fire).",
+        "- Cursium - netherite tier. Tool: Lacerating (bleeding). Armor: Magic Protection.",
+        "- Enderite - netherite tier. Tool: Enderference (stops enemies teleporting). Armor: Ender Dodging.",
+        "# Where they come from",
+        "- Black Steel: Draugr of the Frosted Prison and its chests.",
+        "- Ancient Metal: the Ancient Remnant (a whole block), Koboletons, Kobolediators and Wadjets of the Cursed Pyramid.",
+        "- Witherite: The Harbinger (a whole block). Ignitium: Ignis (3 ingots). Cursium: Maledictus (3 to 4 ingots).",
+        "- Enderite: the Ender Guardian of the Ruined Citadel drops 3 ingots. This is a change of this pack: Cataclysm itself has no source for Enderite yet.",
+        "Molten boss metal can be cast back into ingots and blocks, and the ingots repair tools and armor directly. Press U on an ingot in JEI to see where it comes from."
+      ],
+      "see": ["tinkers-armor", "tinkers-smeltery", "cataclysm"]
+    },
+    {
+      "id": "compat-create-tinkers", "category": "tinkers", "title": "Create + Tinkers: Alloys & Ore",
+      "keywords": ["create", "tinkers", "mixer", "mixing", "alloy", "rose gold", "amethyst bronze", "manyullyn", "cobalt", "crushing", "crusher", "basin", "blaze burner"],
+      "text": [
+        "Some Tinkers alloys can be made in a Create Mechanical Mixer instead of the smeltery:",
+        "- Rose Gold: 1 copper + 1 gold ingot -> 2 rose gold (heated).",
+        "- Amethyst Bronze: 1 copper ingot + 1 amethyst shard -> 1 amethyst bronze (heated).",
+        "- Manyullyn: 3 cobalt ingots + 1 netherite scrap -> 4 manyullyn (superheated).",
+        "Heated = a Blaze Burner with normal fuel under the basin. Superheated = feed the Blaze Burner a Blaze Cake.",
+        "Crushing Wheels turn cobalt ore into raw cobalt (plus a 75% chance of a second) and XP nuggets."
+      ],
+      "see": ["create-basics", "tinkers-smeltery"]
+    },
+    {
+      "id": "compat-slime-islands", "category": "tinkers", "title": "Slime Islands & Getting Slime",
+      "keywords": ["slime", "island", "slime island", "sky slime", "earth slime", "ender slime", "blood", "clay", "sapling", "slimy grass", "geode", "congealed"],
+      "text": [
+        "Tinkers' slime islands generate in new parts of the world:",
+        "- Sky slime islands float high above oceans, beaches, rivers, mountains and forests. An airship is the easy way up.",
+        "- Earth slime islands sit on the ocean.",
+        "- Clay islands appear over oceans, beaches and mountains.",
+        "- Blood islands are in the Nether, ender slime islands in the End.",
+        "Each island has slime trees, slimy grass and its own slimes. Bring back saplings and seeds and grow slime trees at your base for slime balls and congealed slime.",
+        "- Underground slime geodes give slime crystals, and normal green slimes still spawn.",
+        "Islands are rare - expect to travel a good way between them, and they only appear in land generated from now on, so explore away from where you've already been."
+      ],
+      "see": ["tinkers-basics", "structures"]
+    },
+
+    {
+      "id": "ars-basics", "category": "magic", "title": "Ars Nouveau: Getting Started",
+      "keywords": ["ars", "ars nouveau", "magic", "spell", "glyph", "source", "scribe", "scribes table", "spellbook", "spell book", "mana", "worn notebook", "imbuement", "sourcelink", "apparatus", "ritual"],
+      "text": [
+        "Ars Nouveau lets you design your own spells. A spell is a Form, then Effects, then Augments that change them.",
+        "- Form: how it is cast - Projectile, Touch, Self, Underfoot, Orbit...",
+        "- Effects: what it does - Break, Harm, Ignite, Heal, Blink, Light...",
+        "- Augments: tweaks - Amplify (stronger), AOE (wider), Extend Time, Split...",
+        "Example: Projectile + Harm + Amplify = a stronger magic bolt.",
+        "# Getting started",
+        "- Craft the Worn Notebook (Ars' own guide) and a Novice Spell Book. Press C to make spells, V for the spell wheel.",
+        "- Source is magic energy stored in Source Jars. Sourcelinks make it: Volcanic (burning fuel), Agronomic (plants growing), Mycelial (food), Vitalic (animals) and Alchemical (potions).",
+        "- The Imbuement Chamber uses Source to turn amethyst into Source Gems - the main Ars crafting material.",
+        "- Scribe's Table: unlock new glyphs. Enchanting Apparatus + Arcane Pedestals: craft magic gear and better spell books.",
+        "- Mage armor raises your mana and mana regen.",
+        "# Helpers",
+        "- Starbuncles move items between chests. Drygmys collect drops from nearby mobs. Whirlisprigs speed up and harvest crops. Wixies craft and brew for you.",
+        "- Rituals (Ritual Brazier + tablets) do big things like changing the weather or summoning.",
+        "The Worn Notebook explains everything in detail."
+      ],
+      "see": ["ars-addons", "ars-create", "trickster"]
+    },
+    {
+      "id": "ars-addons", "category": "magic", "title": "Ars Add-ons",
+      "keywords": ["ars elemental", "elemancy", "ars additions", "astrologique", "more ars", "starbunclemania", "elemental", "school", "focus", "fire", "water", "earth", "air"],
+      "text": [
+        "- Ars Elemental: the four elemental schools (fire, water, earth, air), each with themed armor, a focus that boosts its spells, and new glyphs and mobs.",
+        "- Ars Elemancy: mixes the schools - dual-element and four-element gear.",
+        "- More Ars Nouveau: extra glyphs like line lasers and gravity wells.",
+        "- Ars Additions: handy tools, storage and decoration for magic bases.",
+        "- Starbunclemania: Starbuncles can carry fluids and do more jobs, plus more Starbuncle helpers.",
+        "- Ars Astrologique: space and astronomy magic (still early - more is coming).",
+        "- Ars Sable: the Miniaturize glyph turns a whole airship or ship into a small item you can carry and place again somewhere with room.",
+        "- Mowzie & Nouveau: Ars magic inspired by Mowzie's Mobs creatures."
+      ],
+      "see": ["ars-basics", "ars-create"]
+    },
+    {
+      "id": "ars-create", "category": "magic", "title": "Magic Meets Machines (Ars + Create)",
+      "keywords": ["ars creo", "ars technica", "starbuncle wheel", "turret", "spell turret", "contraption", "source", "create", "glyph", "crush", "press", "technomancer"],
+      "text": [
+        "- Ars Creo: Starbuncles in a Starbuncle Wheel make rotation for Create. Spell Turrets keep firing while mounted on moving contraptions - magic cannons for your ship.",
+        "- Ars Technica: become a Technomancer - glyphs that do Create's work by hand (crush, press, polish...), magical helpers that transform items, and Create-themed tools and armor.",
+        "- Create Ars Compat: a Source-powered burner for heated Create recipes, and Mechanical Arms can use Ars pedestals."
+      ],
+      "see": ["ars-basics", "create-basics", "airships"]
+    },
+    {
+      "id": "trickster", "category": "magic", "title": "Trickster: Getting Started",
+      "keywords": ["trickster", "trick", "spell", "programming", "scroll", "quill", "wand", "mirror", "mirror of evaluation", "tome of tomfoolery", "knot", "amethyst knot", "mana", "hat", "top hat", "charging array"],
+      "text": [
+        "Trickster is magic you program. Instead of picking spells from a list, you draw glyphs inside circles, and the circles feed their results into each other - so the same few glyphs can be combined into almost anything.",
+        "# The official guide",
+        "- Craft the Tome of Tomfoolery (book + glow ink sac). It is Trickster's full in-game guide with pictures of every glyph. Read its Tutorials section in order - chapters 1 to 7.",
+        "> Trickster on GitHub (official) | https://github.com/enjarai/trickster",
+        "> Trickster Discord (help from the authors and players) | https://discord.gg/WcYsDDQtyR",
+        "# Your starting kit",
+        "- Scroll and Quill (paper + feather + glow ink sac): where you write and store spells. Right-click it to open the spell editor.",
+        "- Mirror of Evaluation (gold, glass pane, amethyst shard): casts things the moment you draw them. Use it to test ideas, make constant values, and cast the spell from a scroll held in your other hand.",
+        "- Wand (stick + 2 iron nuggets + glow ink sac): once a spell is inscribed on it, right-click to cast. This is how you cast spells for real.",
+        "- A Hat (top hat, witch hat or fez): wear it, press ; to pull it into your offhand, and store up to 27 scrolls in it. Shift + scroll picks the active scroll.",
+        "# Mana",
+        "- Spells that change the world (breaking blocks, moving things, making items) cost mana, measured in G. Bigger effects cost much more.",
+        "- Mana lives in Knots - gems sealed in glass. Your first ones are Amethyst Knots: they come already full but can't be recharged.",
+        "- You make Knots with a spell: draw the Ploy of the Moon Watcher in your Mirror while carrying an amethyst shard and a glass block (the Tome shows the exact pattern).",
+        "- Other gem Knots recharge under the night sky - throw them on the ground (they won't despawn) or put them in a Charging Array (tuff + copper + tuff). They charge fastest around full and new moons.",
+        "# Your first real spell",
+        "- Tutorial chapter 3 walks you through a block-breaking spell: write it on a scroll, hold the scroll in your offhand, and cast it with the Mirror. Then chapter 4 shows how to inscribe it onto a Wand."
+      ],
+      "see": ["trickster-spells", "ars-basics"]
+    },
+    {
+      "id": "trickster-spells", "category": "magic", "title": "Trickster: How Spells Work",
+      "keywords": ["trickster", "circle", "subcircle", "glyph", "trick", "ploy", "delusion", "distortion", "ingress", "revision", "extensive revision", "grafting revision", "divider pin", "signature", "spell slot", "inscribe", "notulist", "trigger", "macro"],
+      "text": [
+        "# Circles and glyphs",
+        "- A spell is a tree of circles. The first circle is the root; every other circle hangs off it. Each circle holds one glyph (a \"trick\").",
+        "- A circle takes the results of the circles attached to it, does its job, and passes the result up to its parent. The innermost circles run first, the root runs last.",
+        "- Example: the innermost circle finds what you are looking at, the next one turns that into a block position, and the outer one breaks the block there.",
+        "# Kinds of tricks",
+        "- Delusions: read information with no input (you, a number, where you are looking).",
+        "- Ingresses and Distortions: take values and work things out (positions, maths, lists).",
+        "- Ploys: actually do something to the world - these cost mana.",
+        "- Revisions: editing patterns that change the shape of the spell itself. They work the instant you draw them.",
+        "# Building the shape",
+        "- Extensive Revision adds a new circle inside the one you draw it in. Grafting Revision removes extra circles. The Tome's Spell-Scribing chapter lists many more editing tricks.",
+        "- Order matters: look for the faint blue Divider Pin on a circle's ring. Its attached circles run clockwise starting from the pin, and feed their results in that order.",
+        "- Each trick's page in the Tome shows its Signature: what inputs it needs, in what order, and what it gives back.",
+        "# Casting",
+        "- The Mirror can only run 64 circles per cast, so it is for testing. Wands have no such limit.",
+        "- Notulist's Delusion reads a spell from an item, and Notulist's Ploy writes (inscribes) a spell onto one. That is how you put a spell on a Wand.",
+        "- Long spells use a Spell Slot while they run (shown in your inventory). With no free slot, only the Mirror can cast.",
+        "# Spells on gear",
+        "- Spells can be inscribed onto almost any item. On weapons they run when you hit something, on tools just before you break a block, and on boots just before you land from a fall.",
+        "# Going further",
+        "- Circles inside circles can be stored and reused like functions, which allows loops and recursion - see Tutorial chapters 6 and 7.",
+        "Start small: copy the Tome's example spells exactly, then change one piece at a time to see what it does."
+      ],
+      "see": ["trickster"]
+    },
+
+    {
+      "id": "cataclysm", "category": "combat", "title": "Cataclysm Bosses",
+      "keywords": ["cataclysm", "boss", "bosses", "ignis", "harbinger", "leviathan", "ender guardian", "netherite monstrosity", "maledictus", "ancient remnant", "scylla", "dungeon", "eye"],
+      "text": [
+        "L_Ender's Cataclysm adds huge boss dungeons across the Overworld, Nether and End.",
+        "# Finding them",
+        "- Each Eye item works like an Eye of Ender and leads you to one boss: Eye of Flame, Void, Monstrous, Mech, Abyss, Desert, Curse and Storm. Look them up in JEI.",
+        "# The bosses",
+        "- Ignis, Netherite Monstrosity, The Harbinger, Ender Guardian, The Leviathan, Ancient Remnant, Maledictus and Scylla - plus tough mini-bosses guarding the dungeons.",
+        "# Why fight them",
+        "- Unique weapons and armor with special abilities (. and F7-F9 by default).",
+        "- Boss metals - the best Tinkers materials, needed for the strongest backpack upgrades.",
+        "# Tips",
+        "- Bring good food, potions, a shield and friends. Learn each boss's attacks - most telegraph them.",
+        "- If you die, your gravestone keeps your items safe until you return."
+      ],
+      "see": ["compat-cataclysm-tinkers", "compat-ars-backpacks", "gravestone"]
+    },
+    {
+      "id": "combat-mods", "category": "combat", "title": "Better Combat & Guards",
+      "keywords": ["better combat", "combat", "swing", "combo", "dual wield", "two handed", "mob combat", "guard villagers", "guard", "villager"],
+      "text": [
+        "- Better Combat: weapons swing in real arcs that can hit several enemies, with combos. Two-handed weapons hit harder; you can dual-wield one-handed weapons.",
+        "- Mobs use their own attack animations too (Better Mob Combat), so watch for wind-ups.",
+        "- Guard Villagers: villages have guards that fight raids and monsters. Give a guard better weapons and armor to make it stronger.",
+        "- ParCool dodging works well with Better Combat - dodge (R) out of a big attack."
+      ],
+      "see": ["cataclysm", "parcool", "siege"]
+    },
+    {
+      "id": "mowzies", "category": "combat", "title": "Mowzie's Mobs",
+      "keywords": ["mowzie", "mowzies", "wroughtnaut", "ferrous wroughtnaut", "frostmaw", "umvuthi", "sunbird", "umvuthana", "tongbi", "sculptor", "foliaath", "grottol", "naga", "lantern", "bluff", "elokosa", "boss"],
+      "text": [
+        "Mowzie's Mobs adds hand-animated creatures and bosses, each with its own home and rewards.",
+        "# Bosses",
+        "- Ferrous Wroughtnaut: a giant armored knight sleeping in underground halls. Dodge its axe swings and strike when it gets stuck after a big attack.",
+        "- Frostmaw: a huge ice beast in snowy lands. It is calm until you wake it.",
+        "- Umvuthi, the Sunbird: leader of the masked Umvuthana tribe in savanna villages. Defeat him, or trade with him for powerful blessings.",
+        "- Tongbi, the Sculptor: sets you a climbing test up a tall peak - reach the top without flying, teleporting or building and talk to him to pass.",
+        "# Other creatures",
+        "- Foliaath (jungle snap-plants), Grottol (cave rock creatures that drop diamonds - catch them before they flee), Naga (flying sea serpents near ocean cliffs), Lanterns (glowing night floaters) and more.",
+        "- Bosses drop unique weapons and masks with special powers. Press U on their items in JEI (Just Enough Resources shows mob drops).",
+        "- Mowzie & Nouveau adds Ars Nouveau magic inspired by Mowzie's creatures."
+      ],
+      "see": ["cataclysm", "combat-mods", "helpers"]
+    },
+    {
+      "id": "siege", "category": "combat", "title": "Siege Machines",
+      "keywords": ["siege", "siege machines", "medieval siege", "trebuchet", "catapult", "ballista", "mortar", "culverin", "battering ram", "siege ladder", "siege workbench", "cannonball", "giant arrow", "castle", "attack"],
+      "text": [
+        "Medieval Siege Machines adds war engines for attacking and defending castles.",
+        "# Building one",
+        "- Craft parts (beams, wheels, barrels, counterweights, turret bases) and the machines themselves at a Siege Workbench. Look them up in JEI.",
+        "- Hold the machine item and right-click the ground to place it.",
+        "# Using it",
+        "- Right-click the machine with an empty hand to get on. Shift gets you off.",
+        "- Load ammo: right-click the machine while holding it, or press I while riding to open the machine's inventory.",
+        "- Mortar and Culverin: cannonballs and gunpowder. Catapult and Trebuchet: stones. Ballista: giant arrows.",
+        "- Aim with the mouse and press F to fire. On the Battering Ram, F swings the ram.",
+        "- Siege Ladder: right-click to get on (not while sneaking), hold Space to climb.",
+        "While you ride a machine, F and I only work the machine - they will not swap your offhand or trigger Tinkers leggings."
+      ],
+      "see": ["keys", "big-cannons", "combat-mods"]
+    },
+
+    {
+      "id": "farmers-delight", "category": "food", "title": "Farmer's Delight & Cooking",
+      "keywords": ["farmers delight", "cooking", "cooking pot", "cutting board", "knife", "skillet", "food", "meal", "expanded delight", "stove", "nourishment", "comfort", "hands-on", "stir", "chop"],
+      "text": [
+        "Farmer's Delight turns food into real cooking.",
+        "- Cooking Pot (on a campfire or stove): soups, stews and meals. Most meals give Nourishment (no hunger loss) or Comfort (healing while resting).",
+        "- Cutting Board: put an item on it and hit it with a knife to slice it - many recipes need sliced ingredients, and some give bonus drops.",
+        "- Skillet: fry food fast - and it's a decent weapon.",
+        "- Rice, tomatoes, cabbage and onions grow from wild crops you find in the world.",
+        "# Add-ons",
+        "- Expanded Delight: more crops and foods that fit with the others.",
+        "- Brewin' and Chewin': a Keg ferments drinks (mead, beer, wine...) and makes cheese over time - fill it, wait, then bottle the result.",
+        "- Miner's Delight: cave cooking - meals made from things you find underground (bat wings, squid, cave plants and more). Look its items up in JEI with @minersdelight.",
+        "- Ocean's Delight: seafood dishes made from squid, guardians, fish and other sea creatures.",
+        "- Create Slice & Dice / FD Extended / Central Kitchen: automate cutting and cooking with Create (Central Kitchen lets Create machines run every cooking pot recipe).",
+        "# Hands-on cooking (Hands-On Delight)",
+        "- The Cooking Pot, Cutting Board and Skillet work right in the world, with no menu screens: put the ingredients in and stir the pot or chop on the board yourself. Friends nearby can see what you are cooking.",
+        "- It works for every Farmer's Delight recipe, including Expanded Delight, Brewin' and Chewin' and Miner's Delight. Hoppers and Create automation still work.",
+        "AppleSkin shows how much hunger and saturation each food restores."
+      ],
+      "see": ["compat-dagger-knife", "seasons"]
+    },
+    {
+      "id": "fishing", "category": "food", "title": "Fishing (Tide)",
+      "keywords": ["fish", "fishing", "tide", "rod", "fishing rod", "bobber", "hook", "line", "bait", "angling table", "fishing journal", "crate", "lava fishing", "fish display", "legendary fish"],
+      "text": [
+        "Tide turns fishing into a hobby: over a hundred new fish, each living in certain waters, biomes, times of day and weather.",
+        "# Catching",
+        "- Cast as normal. When something bites, a short catching minigame appears - follow its prompt to land the fish. Failing lets it get away.",
+        "- Different fish live in rivers, oceans, caves, the deep, even lava and the End. Try new places, nights and storms.",
+        "# Your gear",
+        "- Angling Table: customise your rod with a Bobber (looks), a Hook and a Line. Better hooks and lines (copper, diamond...) make catches easier.",
+        "- Bait (and special baits) attracts fish faster and changes what bites.",
+        "- Special rods fish where normal ones can't: the Blazing Fishing Rod and Fiery Hook for lava, the Crystal Fishing Rod and others for rarer spots.",
+        "# Collecting",
+        "- The Fishing Journal records every fish you catch, where it lives and how rare it is.",
+        "- You sometimes reel in Wooden, Obsidian or Purpur Crates full of loot.",
+        "- Show off a catch on a Fish Display. Fish can be cooked or used in Farmer's Delight recipes."
+      ],
+      "see": ["farmers-delight", "sea"]
+    },
+    {
+      "id": "compat-dagger-knife", "category": "food", "title": "Tinkers Dagger = Knife",
+      "keywords": ["dagger", "knife", "cutting board", "farmers delight", "tinkers", "cut"],
+      "text": [
+        "A Tinkers dagger counts as a knife: use it on a Cutting Board and anywhere else that asks for one.",
+        "It uses the dagger's durability and keeps its modifiers (Luck/Looting gives more drops)."
+      ],
+      "see": ["farmers-delight", "tinkers-basics"]
+    },
+    {
+      "id": "seasons", "category": "food", "title": "Seasons & Greenhouses",
+      "keywords": ["season", "seasons", "spring", "summer", "autumn", "fall", "winter", "crop", "grow", "serene", "greenhouse", "radiator", "grow light", "boiling water", "cold water", "seasonal dial"],
+      "text": [
+        "The year cycles through spring, summer, autumn and winter. Leaves and grass change colour with the season, and winter brings snow and ice.",
+        "- Crops only grow in certain seasons - check a crop's tooltip before planting.",
+        "- Track the season with a Season Sensor, Calendar or Seasonal Dial.",
+        "# Greenhouses",
+        "- A glass-covered farm keeps growing out of season.",
+        "- Greenhouse Radiator: Boiling Water heats a sealed greenhouse, Cold Water cools it. Make Boiling Water in a Basin over a lit Blaze Burner; Cold Water from water mixed with ice or snow.",
+        "- Grow Lights let crops grow day and night. Infrared Grow Lights also warm the area."
+      ],
+      "see": ["farmers-delight", "weather"]
+    },
+
+    {
+      "id": "weather", "category": "world", "title": "Weather & Storms",
+      "keywords": ["weather", "rain", "storm", "tornado", "gale", "hurricane", "sandstorm", "blizzard", "snowstorm", "ice storm", "thunder", "lightning", "tsunami", "waterspout", "meteor", "rare event", "forecast", "safe", "grief", "destroy", "fire"],
+      "text": [
+        "Create: Atmospherics runs the weather. It changes from region to region, so it can be sunny here and stormy a few hundred blocks away.",
+        "- Rain and snow only fall under clouds, so you can watch a shower cross the land.",
+        "- Storms can build into gales and hurricanes. Deserts get sandstorms, cold places get blizzards and ice storms.",
+        "- Out in the open, strong wind shoves you and scatters dropped items, and ice storms slow you down. Shelter always protects you.",
+        "- Rare events happen now and then: tornadoes, waterspouts, rogue waves, maelstroms, tsunamis and meteor showers.",
+        "- A tsunami's flood can kill - get to high ground or inside if you see one coming.",
+        "- In this pack weather never damages builds: tornadoes and floods don't tear up blocks, storms don't flatten crops, lightning doesn't start fires and heatwaves don't dry up water. Cold snaps can still freeze open water and warm spells melt ice.",
+        "- Some rare events are just to look at: auroras on clear winter nights far north or south of spawn, the Great Comet, rainbows and halos, and the Flying Dutchman ghost ship at sea.",
+        "- A Climate Sensor gives a five-minute forecast. Storm wind pushes airships and sailing ships - see Wind, Storms & Flying Safely."
+      ],
+      "see": ["wind", "seasons"]
+    },
+    {
+      "id": "biomes", "category": "world", "title": "Biomes & Terrain",
+      "keywords": ["biome", "biomes", "terralith", "tectonic", "incendium", "nullscape", "terrain", "mountain", "nether", "end", "cave biome"],
+      "text": [
+        "- Terralith: dozens of new Overworld biomes - cliffs, canyons, shrublands, frozen peaks.",
+        "- Tectonic: much bigger mountains, deeper oceans and wider rivers.",
+        "- YUNG's Cave Biomes: new underground biomes with their own blocks and looks.",
+        "- Incendium: dramatic new Nether biomes with their own mobs, loot and structures.",
+        "- Nullscape: a reworked End with huge floating islands - perfect for airships."
+      ],
+      "see": ["structures", "alexs-caves"]
+    },
+    {
+      "id": "structures", "category": "world", "title": "Structures, Villages & Dungeons",
+      "keywords": ["structure", "dungeon", "yungs", "moogs", "ctov", "village", "villages", "stronghold", "mineshaft", "temple", "fortress", "ruin", "loot", "explore"],
+      "text": [
+        "- YUNG's mods: rebuilt strongholds, mineshafts, dungeons, desert and jungle temples, witch huts, ocean monuments, Nether fortresses and the End island, plus bridges and extras. Expect traps and better loot.",
+        "- Villages (CTOV): many new village styles for different biomes, so villages look like they belong where they are.",
+        "- Moog's structures: ruins, towers and camps across the Overworld, oceans, the sky, the Nether and the End.",
+        "- Unnamed Desert and Unnamed Sea: extra desert, badlands, beach and ocean structures - ruins, camps, rafts and fossils to dig up.",
+        "- Mowzie's Mobs and Alex's Caves have their own homes too: Wroughtnaut halls, Umvuthana villages and huge cave biomes.",
+        "- Cataclysm: boss dungeons (follow the Eye items). Cataclysm mobs also show up in YUNG's Nether fortresses.",
+        "- Tinkers slime islands: floating sky islands, ocean islands, Nether blood islands and End ender islands - see Slime Islands & Getting Slime."
+      ],
+      "see": ["cataclysm", "compat-slime-islands", "biomes"]
+    },
+    {
+      "id": "alexs-caves", "category": "world", "title": "Alex's Caves",
+      "keywords": ["alexs caves", "alex", "cave", "caves", "magnetic", "toxic", "primordial", "abyssal", "forlorn", "candy", "radiation", "dinosaur"],
+      "text": [
+        "Alex's Caves adds rare, huge underground biomes, each with its own mobs, blocks, gear and secrets:",
+        "- Magnetic Caves: magnets, metal and robots. Primordial Caves: dinosaurs and jungle.",
+        "- Toxic Caves: radiation and dangerous waste. Abyssal Chasm: deep, dark underwater caves.",
+        "- Forlorn Hollows: creepy darkness. Candy Cavity: everything is sweets.",
+        "Find them with cave maps sold by cartographer villagers. \\ (backslash) uses special Alex's Caves abilities."
+      ],
+      "see": ["biomes"]
+    },
+
+    {
+      "id": "backpacks", "category": "qol", "title": "Backpacks & Storage",
+      "keywords": ["backpack", "sophisticated", "storage", "chest", "barrel", "upgrade", "magnet", "pickup", "filter", "feeding", "compacting", "void"],
+      "text": [
+        "# Sophisticated Backpacks",
+        "- Wear one on your back (B opens it). Upgrade the tier: leather > copper > iron > gold > diamond > netherite for more space and upgrade slots.",
+        "- Useful upgrades: Pickup and Magnet (grab items), Feeding (eats for you), Refill, Restock, Compacting, Void, Crafting, Smelting, Tool Swapper.",
+        "# Sophisticated Storage",
+        "- Chests, barrels and shulker boxes you can upgrade the same way, with the same kinds of upgrades.",
+        "Both work with Create: backpacks and storage can be filled and emptied by Create machines and contraptions.",
+        "Modded chests and barrels also keep working as storage when they are part of a moving contraption, ship or train (Create: Compatible Storage)."
+      ],
+      "see": ["compat-ars-backpacks"]
+    },
+    {
+      "id": "compat-ars-backpacks", "category": "qol", "title": "Ars Backpack Upgrades",
+      "keywords": ["backpack", "upgrade", "potion jar", "enchanter", "ars", "sophisticated", "witherite", "ancient metal", "source"],
+      "text": [
+        "Ars Nouveau adds backpack upgrades:",
+        "- Source upgrades: store Source in your backpack and feed it to your spells.",
+        "- Potion Jar Upgrade (keeps potion effects going): needs a Witherite Ingot in this pack.",
+        "- Enchanter's Upgrade (repairs enchanted gear with Source): needs an Ancient Metal Ingot in this pack.",
+        "The last two were too strong for a gold ingot, so they cost boss metal."
+      ],
+      "see": ["backpacks", "ars-basics", "cataclysm"]
+    },
+    {
+      "id": "gravestone", "category": "qol", "title": "Dying, Graves & Sleeping Bags",
+      "keywords": ["death", "die", "died", "grave", "gravestone", "items", "lost", "recover", "comforts", "sleeping bag", "hammock"],
+      "text": [
+        "When you die, a gravestone keeps all your items - backpack and accessories included - AND all your XP (not just the few levels vanilla drops). Go back and break it to get everything back; the XP goes to whoever breaks the grave.",
+        "Died in the air or over water? The grave is placed as close as possible to where you died. Your death point is on the map.",
+        "Comforts: Sleeping Bags let you sleep through the night on a trip without moving your spawn point. Hammocks let you nap through the day."
+      ],
+      "see": ["backpacks", "cataclysm", "map"]
+    },
+    {
+      "id": "helpers", "category": "qol", "title": "JEI, Jade & Other Helpers",
+      "keywords": ["jei", "recipe", "recipes", "uses", "jade", "polymorph", "conflict", "appleskin", "mouse tweaks", "carry on", "tooltip", "search", "almost unified", "unify", "duplicate"],
+      "text": [
+        "- JEI: item list beside your inventory. R = recipes, U = uses. Search a mod's items with @modname, for example @create.",
+        "- Just Enough Resources (inside JEI): press R on an ore to see which heights it spawns at, or U on a mob drop to see which mob drops it and how often.",
+        "- Saw (Universal Sawmill): cuts logs and planks into any wooden block (stairs, slabs, fences...) with less waste than crafting.",
+        "- Jade: shows what you are looking at, its health or progress, and which mod it is from.",
+        "- Polymorph: if one recipe can make two different items, a button lets you pick which one.",
+        "- AppleSkin: hunger and saturation shown on food and on your hunger bar.",
+        "- Mouse Tweaks: drag across slots to spread or collect stacks, scroll the wheel to move items.",
+        "- Carry On: shift + right-click with an empty hand to pick up a chest (with its contents) or an animal.",
+        "- Metals from different mods (steel, bronze, zinc...) are merged into one item each, so they always stack and work in every recipe.",
+        "- A held torch or glowing item lights up the area around you."
+      ],
+      "see": ["keys", "map"]
+    },
+    {
+      "id": "map", "category": "qol", "title": "Minimap & World Map",
+      "keywords": ["map", "minimap", "world map", "xaero", "waypoint", "coordinates", "death point"],
+      "text": [
+        "Xaero's Minimap (top-right) and World Map show everywhere you have been.",
+        "- M: world map. U: waypoint list. ` (grave): add a waypoint where you stand. = : bigger minimap. Insert: minimap settings.",
+        "- Mark bases, dungeons and boss structures. You can share waypoints with friends in chat.",
+        "- Your death point is marked automatically.",
+        "Teleporting from the map is turned off - travel is part of the adventure."
+      ],
+      "see": ["keys", "gravestone"]
+    }
+  ]
+}
