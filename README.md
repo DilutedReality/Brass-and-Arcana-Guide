@@ -34,6 +34,8 @@ NeoForge 21.1.265, with no other mods and with the whole Gears & Grimoires pack.
 ## Credits
 Made for the Gears & Grimoires modpack. MIT licence.
 
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
 ## Pictures
 The guide opens on its welcome page: sections and topics on the left, the page on the right.
 
@@ -62,4 +64,9 @@ The mod's code is in `src/main/java/gg/guide`:
 The pages are in `src/main/resources/assets/gg_guide/guide/guide.json`.
 
 ## Building
-There is no Gradle build in this repository yet. The jar is compiled with `javac --release 21` against Minecraft 1.21.1 with Mojang's names and NeoForge 21.1 (the classes of a NeoForge development setup). It needs no other mod to compile. The classes and `src/main/resources` are then packed into a jar whose manifest has `Implementation-Title: gg_guide` and the version from `neoforge.mods.toml`.
+The repository uses NeoForge's ModDevGradle (based on the official 1.21.1 MDK). You need Java 21.
+
+1. Run `gradlew.bat build` on Windows (`./gradlew build` on Linux or macOS). The first build downloads Gradle, NeoForge 21.1.265 and Minecraft 1.21.1.
+2. The jar is written to `build/libs/gg-guide-1.21.1-<version>.jar`.
+
+The Guide compiles against Minecraft 1.21.1 with Mojang's names and NeoForge only, which Gradle gets by itself. It needs no other mod to compile, so there is nothing to put in a `libs/` folder. The jar's manifest has `Implementation-Title: gg_guide` and the version. When you change the version, change it in both `gradle.properties` (`mod_version`) and `neoforge.mods.toml`.

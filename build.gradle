@@ -1,0 +1,40 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    // Output: build/libs/gg-guide-1.21.1-<version>.jar
+    archivesName = 'gg-guide-1.21.1'
+}
+
+// Minecraft 1.21.1 runs on Java 21
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    // Minecraft 1.21.1 with Mojang's names, plus NeoForge and the libraries it ships
+    // (Gson, Blaze3D). The Guide needs no other mod to compile.
+    version = project.neo_version
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+        attributes(
+            'Implementation-Title': mod_id,
+            'Implementation-Version': mod_version
+        )
+    }
+}
