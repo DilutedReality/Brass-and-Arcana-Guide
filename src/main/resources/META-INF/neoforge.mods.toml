@@ -1,13 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
 license = "MIT"
-issueTrackerURL = "https://github.com/DilutedReality/Gear-s-Grimoires-Guide/issues"
+issueTrackerURL = "https://github.com/DilutedReality/Brass-and-Arcana-Guide/issues"
 
 [[mods]]
 modId = "gg_guide"
-version = "1.0.11"
+version = "1.0.12"
 displayName = "Brass & Arcana: Guide"
-displayURL = "https://github.com/DilutedReality/Gear-s-Grimoires-Guide"
+displayURL = "https://github.com/DilutedReality/Brass-and-Arcana-Guide"
 authors = "DilutedReality"
 displayTest = "IGNORE_ALL_VERSION"
 description = '''

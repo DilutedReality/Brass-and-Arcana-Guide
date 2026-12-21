@@ -7,8 +7,9 @@
 Brass & Arcana has over 200 mods. This guide puts what a player needs to know in one place: how to build an airship, which Cataclysm metals work as Tinkers materials, what the pack changed and which key does what. Open it anywhere, type a word, and the matching pages show up.
 
 ## What it does
-- **45 pages in 9 sections:** Getting Started, Create & Machines, Airships & Sailing, Tinkers' Construct, Magic, Bosses & Combat, Food & Farming, World & Exploration, and Storage & Everyday Tools.
+- **Over 40 pages in 9 sections:** Getting Started, Create & Machines, Airships & Sailing, Tinkers' Construct, Magic, Bosses & Combat, Food & Farming, World & Exploration, and Storage & Everyday Tools.
 - **Search:** type in the box at the top left. Enter opens the top result.
+- **Only pages for mods you have:** a page about a mod the game doesn't have is left out, together with its search words and links. Without Trickster, for example, its two pages don't show.
 - **Open it anywhere:** press ' (apostrophe), or use the Guide button in the pause menu. The key can be changed in Controls.
 - **See also:** each page links to related pages. The Trickster page also links to that mod's GitHub and Discord; a web link opens only after the game asks you.
 - **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once; a key you change later stays yours. A few rarely used keys are left without a key, among them Minecraft's Save and Load Hotbar Activator (C and X, creative mode) and Iris' Reload Shaders. Set them again in Controls if you use them; while the Guide is installed, Reset in Controls brings back this layout.
@@ -17,9 +18,9 @@ Brass & Arcana has over 200 mods. This guide puts what a player needs to know in
 ## For other modpacks
 The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack can replace them with your own pack's guide. The file has two lists:
 - `categories`: `id`, `name` and `color` (hex, for example `"FFC857"`).
-- `entries`: `id`, `category`, `title`, `keywords` (extra search words), `text` (the page's lines) and `see` (ids of related pages).
+- `entries`: `id`, `category`, `title`, `keywords` (extra search words), `text` (the page's lines) and `see` (ids of related pages). An entry can also have `mods` (mod ids): the page then only shows when all of them are installed.
 
-In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap.
+In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap. Put `?modid ` in front of a line to show it only when that mod is installed, or `?!modid ` to show it only when it isn't.
 
 The key layout is made for the Brass & Arcana modpack and its sister pack. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
 
@@ -50,7 +51,7 @@ A page with steps: building your first airship.
 ![](docs/screenshots/3-airships.jpg)
 
 ## Bug reports
-Please report problems in the [issues](https://github.com/DilutedReality/Gear-s-Grimoires-Guide/issues): say what you did, and add your `latest.log`. A mistake on a page counts too: name the page.
+Please report problems in the [issues](https://github.com/DilutedReality/Brass-and-Arcana-Guide/issues): say what you did, and add your `latest.log`. A mistake on a page counts too: name the page.
 
 ## The source
 The mod's code is in `src/main/java/gg/guide`:

@@ -21,7 +21,8 @@
         "- JEI (the item list beside your inventory): hover an item, press R for how to make it, U for what it is used in.",
         "- Create, Aeronautics and sailing blocks: hover the item and hold W to watch a Ponder scene that shows exactly how it works.",
         "- Jade: look at a block or mob and the box at the top of the screen says what it is and which mod it is from.",
-        "- Some mods have their own book: Tinkers (Materials and You), Ars Nouveau (Worn Notebook), Trickster. Find them in JEI.",
+        "?!trickster - Some mods have their own book: Tinkers (Materials and You) and Ars Nouveau (Worn Notebook). Find them in JEI.",
+        "?trickster - Some mods have their own book: Tinkers (Materials and You), Ars Nouveau (Worn Notebook), Trickster. Find them in JEI.",
         "- This guide: press ' (apostrophe) anywhere, or the ✦ Guide button in the pause menu."
       ],
       "see": ["progression", "keys", "pack-changes"]
@@ -61,7 +62,7 @@
         "- Shift + right-click with an empty hand: pick up a chest (with its contents) or an animal (Carry On).",
         "# Magic",
         "- C: Ars Nouveau spell book. V: spell wheel. Z / X: previous / next spell.",
-        "- ; (semicolon): Trickster - take hat. F6: Trickster - edit the held spell.",
+        "?trickster - ; (semicolon): Trickster - take hat. F6: Trickster - edit the held spell.",
         "# Combat & abilities",
         "- . (period): Cataclysm weapon ability. F7 / F8 / F9: Cataclysm helmet / chestplate / boots ability.",
         "- \\ (backslash): Alex's Caves special ability.",
@@ -506,7 +507,7 @@
       "see": ["ars-basics", "create-basics", "airships"]
     },
     {
-      "id": "trickster", "category": "magic", "title": "Trickster: Getting Started",
+      "id": "trickster", "category": "magic", "title": "Trickster: Getting Started", "mods": ["trickster"],
       "keywords": ["trickster", "trick", "spell", "programming", "scroll", "quill", "wand", "mirror", "mirror of evaluation", "tome of tomfoolery", "knot", "amethyst knot", "mana", "hat", "top hat", "charging array"],
       "text": [
         "Trickster is magic you program. Instead of picking spells from a list, you draw glyphs inside circles, and the circles feed their results into each other - so the same few glyphs can be combined into almost anything.",
@@ -530,7 +531,7 @@
       "see": ["trickster-spells", "ars-basics"]
     },
     {
-      "id": "trickster-spells", "category": "magic", "title": "Trickster: How Spells Work",
+      "id": "trickster-spells", "category": "magic", "title": "Trickster: How Spells Work", "mods": ["trickster"],
       "keywords": ["trickster", "circle", "subcircle", "glyph", "trick", "ploy", "delusion", "distortion", "ingress", "revision", "extensive revision", "grafting revision", "divider pin", "signature", "spell slot", "inscribe", "notulist", "trigger", "macro"],
       "text": [
         "# Circles and glyphs",

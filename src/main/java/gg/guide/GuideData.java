@@ -7,6 +7,7 @@ import com.google.gson.JsonParser;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.Resource;
+import net.neoforged.fml.ModList;
 
 import java.io.Reader;
 import java.util.*;
@@ -47,12 +48,19 @@ public final class GuideData {
         }
         for (JsonElement el : root.getAsJsonArray("entries")) {
           JsonObject o = el.getAsJsonObject();
+          // "mods": a page about mods the game doesn't have is left out, with its search words and see-also links
+          if (!allLoaded(strings(o.getAsJsonArray("mods")))) continue;
+          List<String> text = new ArrayList<>();
+          for (String line : strings(o.getAsJsonArray("text"))) {
+            String shown = lineIfLoaded(line);
+            if (shown != null) text.add(shown);
+          }
           Entry e = new Entry(
               o.get("id").getAsString(),
               o.has("category") ? o.get("category").getAsString() : "misc",
               o.get("title").getAsString(),
               strings(o.getAsJsonArray("keywords")),
-              strings(o.getAsJsonArray("text")),
+              text,
               strings(o.getAsJsonArray("see")));
           data.entries.add(e);
           data.byId.put(e.id(), e);
@@ -62,6 +70,27 @@ public final class GuideData {
       data.error = "Could not read guide: " + ex.getMessage();
     }
     return data;
+  }
+
+  private static boolean allLoaded(List<String> mods) {
+    for (String m : mods) if (!ModList.get().isLoaded(m.trim())) return false;
+    return true;
+  }
+
+  /**
+   * A line that starts with "?modid " is shown only when that mod is installed, "?!modid " only when it isn't;
+   * several mods are separated by commas ("?a,b " = all of them). Returns the line without its condition, or null.
+   */
+  static String lineIfLoaded(String line) {
+    if (!line.startsWith("?")) return line;
+    int space = line.indexOf(' ');
+    if (space < 2) return line;
+    String cond = line.substring(1, space);
+    boolean not = cond.startsWith("!");
+    if (not) cond = cond.substring(1);
+    if (cond.isEmpty()) return line;
+    boolean loaded = allLoaded(Arrays.asList(cond.split(",")));
+    return loaded != not ? line.substring(space + 1) : null;
   }
 
   private static List<String> strings(JsonArray arr) {
