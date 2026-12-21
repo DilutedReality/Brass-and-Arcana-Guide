@@ -12,7 +12,7 @@ authors = "DilutedReality"
 displayTest = "IGNORE_ALL_VERSION"
 description = '''
 The Gears & Grimoires Guide (players' games only, not needed on the server): press ' (apostrophe) or the Guide
-button in the pause menu for a searchable guide to every mod in the pack and all the cross-mod changes.
+button in the pause menu for a searchable guide to the pack's main mods and its cross-mod changes.
 
 Pack key layout: sets default keys for many mods so they do not clash (only keys you never changed are moved, once).
 '''

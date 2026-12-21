@@ -10,8 +10,8 @@ Gears & Grimoires has over 200 mods. This guide puts what a player needs to know
 - **45 pages in 9 sections:** Getting Started, Create & Machines, Airships & Sailing, Tinkers' Construct, Magic, Bosses & Combat, Food & Farming, World & Exploration, and Storage & Everyday Tools.
 - **Search:** type in the box at the top left. Enter opens the top result.
 - **Open it anywhere:** press ' (apostrophe), or use the Guide button in the pause menu. The key can be changed in Controls.
-- **See also:** each page links to related pages, and some link to a mod's own web pages.
-- **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once; a key you change later stays yours.
+- **See also:** each page links to related pages. The Trickster page also links to that mod's GitHub and Discord; a web link opens only after the game asks you.
+- **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once; a key you change later stays yours. A few rarely used keys are left without a key, among them Minecraft's Save and Load Hotbar Activator (C and X, creative mode) and Iris' Reload Shaders. Set them again in Controls if you use them; while the Guide is installed, Reset in Controls brings back this layout.
 - **Siege machines keep their keys:** while you ride a Medieval Siege Machines machine, F and I go to the machine only. Before, firing or opening it also swapped your hands or used Tinkers' leggings.
 
 ## For other modpacks
@@ -21,7 +21,7 @@ The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack c
 
 In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap.
 
-The key layout is made for the Gears & Grimoires modpacks. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours.
+The key layout is made for the Gears & Grimoires modpacks. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
 
 ## Requirements
 - Minecraft 1.21.1 with NeoForge 21.1.
