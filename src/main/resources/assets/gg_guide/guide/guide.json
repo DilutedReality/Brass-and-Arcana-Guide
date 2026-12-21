@@ -34,7 +34,7 @@
         "There is no fixed path - this is just a route that unlocks things in a sensible order.",
         "# 1. Settle in",
         "- Farmer's Delight: a Cooking Pot on a campfire or stove and a Cutting Board. Cooked meals keep you fed far longer.",
-        "- Seasons change which crops grow, so plant what the season allows (check the crop's tooltip).",
+        "- Out of season, crops grow slowly, so plant what the season favours (check the crop's tooltip).",
         "- A Leather Backpack for extra carrying space.",
         "# 2. First machines and tools",
         "- Create: andesite alloy, a water wheel, then a millstone, press and encased fan. Hold W over everything.",
@@ -91,8 +91,10 @@
         "- Create mixers can make Tinkers alloys, and Create crushing wheels process cobalt ore.",
         "- A Tinkers dagger works as a Farmer's Delight knife.",
         "- The two strongest Ars backpack upgrades need boss metal.",
-        "- Tinkers slime islands are back: sky, earth and clay islands in the Overworld, blood islands in the Nether, ender islands in the End.",
-        "- Storms, tornadoes and tsunamis never break blocks, flatten crops or start fires, and heatwaves never dry up your ponds or farm water. (Cold weather can still freeze water and warm weather melts ice.)",
+        "- Tinkers slime islands are half as common as in Tinkers itself: sky, earth and clay islands in the Overworld, blood islands in the Nether, ender islands in the End.",
+        "- Tornadoes and tsunamis never tear up blocks, and storms never flatten crops.",
+        "?!gg_private - Lightning can still set wooden builds on fire, as in vanilla.",
+        "?gg_private - Storm lightning never starts fires, and heatwaves never dry up your ponds or farm water. (Cold weather can still freeze water and warm weather melts ice.)",
         "- While you ride a siege machine, its F and I keys only work the machine.",
         "- Duplicate metals from different mods are merged into one item each, so they all stack.",
         "- Teleporting from the map is off - travel is part of the adventure."
@@ -454,7 +456,7 @@
         "- Blood islands are in the Nether, ender slime islands in the End.",
         "Each island has slime trees, slimy grass and its own slimes. Bring back saplings and seeds and grow slime trees at your base for slime balls and congealed slime.",
         "- Underground slime geodes give slime crystals, and normal green slimes still spawn.",
-        "Islands are rare - expect to travel a good way between them, and they only appear in land generated from now on, so explore away from where you've already been."
+        "Islands are rare - expect to travel a good way between them. They only appear in newly generated land, so explore away from where you've already been."
       ],
       "see": ["tinkers-basics", "structures"]
     },
@@ -680,7 +682,7 @@
       "keywords": ["season", "seasons", "spring", "summer", "autumn", "fall", "winter", "crop", "grow", "serene", "greenhouse", "radiator", "grow light", "boiling water", "cold water", "seasonal dial"],
       "text": [
         "The year cycles through spring, summer, autumn and winter. Leaves and grass change colour with the season, and winter brings snow and ice.",
-        "- Crops only grow in certain seasons - check a crop's tooltip before planting.",
+        "- Out of season, crops grow slowly - check a crop's tooltip before planting.",
         "- Track the season with a Season Sensor, Calendar or Seasonal Dial.",
         "# Greenhouses",
         "- A glass-covered farm keeps growing out of season.",
@@ -692,7 +694,7 @@
 
     {
       "id": "weather", "category": "world", "title": "Weather & Storms",
-      "keywords": ["weather", "rain", "storm", "tornado", "gale", "hurricane", "sandstorm", "blizzard", "snowstorm", "ice storm", "thunder", "lightning", "tsunami", "waterspout", "meteor", "rare event", "forecast", "safe", "grief", "destroy", "fire"],
+      "keywords": ["weather", "rain", "storm", "tornado", "gale", "hurricane", "sandstorm", "blizzard", "snowstorm", "ice storm", "thunder", "lightning", "tsunami", "waterspout", "meteor", "rare event", "forecast", "safe", "grief", "destroy"],
       "text": [
         "Create: Atmospherics runs the weather. It changes from region to region, so it can be sunny here and stormy a few hundred blocks away.",
         "- Rain and snow only fall under clouds, so you can watch a shower cross the land.",
@@ -700,7 +702,8 @@
         "- Out in the open, strong wind shoves you and scatters dropped items, and ice storms slow you down. Shelter always protects you.",
         "- Rare events happen now and then: tornadoes, waterspouts, rogue waves, maelstroms, tsunamis and meteor showers.",
         "- A tsunami's flood can kill - get to high ground or inside if you see one coming.",
-        "- In this pack weather never damages builds: tornadoes and floods don't tear up blocks, storms don't flatten crops, lightning doesn't start fires and heatwaves don't dry up water. Cold snaps can still freeze open water and warm spells melt ice.",
+        "- In this pack tornadoes and floods don't tear up blocks, and storms don't flatten crops.",
+        "?gg_private - Lightning doesn't start fires and heatwaves don't dry up water, so weather never damages builds. Cold snaps can still freeze open water and warm spells melt ice.",
         "- Some rare events are just to look at: auroras on clear winter nights far north or south of spawn, the Great Comet, rainbows and halos, and the Flying Dutchman ghost ship at sea.",
         "- A Climate Sensor gives a five-minute forecast. Storm wind pushes airships and sailing ships - see Wind, Storms & Flying Safely."
       ],
@@ -776,7 +779,7 @@
       "keywords": ["death", "die", "died", "grave", "gravestone", "items", "lost", "recover", "comforts", "sleeping bag", "hammock"],
       "text": [
         "When you die, a gravestone keeps all your items - backpack and accessories included - AND all your XP (not just the few levels vanilla drops). Go back and break it to get everything back; the XP goes to whoever breaks the grave.",
-        "Died in the air or over water? The grave is placed as close as possible to where you died. Your death point is on the map.",
+        "Died on an airship or a ship? The grave stays on board. Died in the air or over water? The grave is placed as close as possible to where you died. Your death point is on the map.",
         "Comforts: Sleeping Bags let you sleep through the night on a trip without moving your spawn point. Hammocks let you nap through the day."
       ],
       "see": ["backpacks", "cataclysm", "map"]
