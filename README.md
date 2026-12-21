@@ -1,10 +1,10 @@
 <p align="center"><img src="docs/logo.png" width="160" alt=""></p>
 
-# Gears & Grimoires: Guide
+# Brass & Arcana: Guide
 
-**The in-game guide of the Gears & Grimoires modpack: press ' for a searchable guide to the pack's mods.**
+**The in-game guide of the Brass & Arcana modpack: press ' for a searchable guide to the pack's mods.**
 
-Gears & Grimoires has over 200 mods. This guide puts what a player needs to know in one place: how to build an airship, which Cataclysm metals work as Tinkers materials, what the pack changed and which key does what. Open it anywhere, type a word, and the matching pages show up.
+Brass & Arcana has over 200 mods. This guide puts what a player needs to know in one place: how to build an airship, which Cataclysm metals work as Tinkers materials, what the pack changed and which key does what. Open it anywhere, type a word, and the matching pages show up.
 
 ## What it does
 - **45 pages in 9 sections:** Getting Started, Create & Machines, Airships & Sailing, Tinkers' Construct, Magic, Bosses & Combat, Food & Farming, World & Exploration, and Storage & Everyday Tools.
@@ -21,7 +21,7 @@ The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack c
 
 In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap.
 
-The key layout is made for the Gears & Grimoires modpacks. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
+The key layout is made for the Brass & Arcana modpack and its sister pack. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
 
 ## Requirements
 - Minecraft 1.21.1 with NeoForge 21.1.
@@ -29,10 +29,10 @@ The key layout is made for the Gears & Grimoires modpacks. In another pack it gi
 - No other mod is required.
 
 ## Tested with
-NeoForge 21.1.265, with no other mods and with the whole Gears & Grimoires pack.
+NeoForge 21.1.265, with no other mods and with the whole Brass & Arcana pack.
 
 ## Credits
-Made for the Gears & Grimoires modpack. MIT licence.
+Made for the Brass & Arcana modpack. MIT licence.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
 

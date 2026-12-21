@@ -5,13 +5,13 @@ issueTrackerURL = "https://github.com/DilutedReality/Gear-s-Grimoires-Guide/issu
 
 [[mods]]
 modId = "gg_guide"
-version = "1.0.10"
-displayName = "Gears & Grimoires: Guide"
+version = "1.0.11"
+displayName = "Brass & Arcana: Guide"
 displayURL = "https://github.com/DilutedReality/Gear-s-Grimoires-Guide"
 authors = "DilutedReality"
 displayTest = "IGNORE_ALL_VERSION"
 description = '''
-The Gears & Grimoires Guide (players' games only, not needed on the server): press ' (apostrophe) or the Guide
+The Brass & Arcana Guide (players' games only, not needed on the server): press ' (apostrophe) or the Guide
 button in the pause menu for a searchable guide to the pack's main mods and its cross-mod changes.
 
 Pack key layout: sets default keys for many mods so they do not clash (only keys you never changed are moved, once).

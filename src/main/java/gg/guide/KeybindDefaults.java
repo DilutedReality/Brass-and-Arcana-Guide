@@ -167,7 +167,7 @@ public final class KeybindDefaults {
     }
     if (changedMarker) {
       List<String> out = new ArrayList<>();
-      out.add("# Gears & Grimoires: pack keybind defaults already applied to these keys.");
+      out.add("# Brass & Arcana: pack keybind defaults already applied to these keys.");
       out.add("# Delete a line to have that key moved to the pack default again (if you never changed it).");
       out.addAll(applied);
       Files.write(marker, out, StandardCharsets.UTF_8);

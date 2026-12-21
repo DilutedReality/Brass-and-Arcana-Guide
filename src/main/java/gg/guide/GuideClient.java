@@ -46,7 +46,7 @@ public final class GuideClient {
       if (event.getScreen() instanceof PauseScreen pause && pause.showsPauseMenu()) {
         event.addListener(Button.builder(Component.literal("✦ Guide"), b -> open(pause))
             .bounds(6, 6, 64, 20)
-            .tooltip(net.minecraft.client.gui.components.Tooltip.create(Component.literal("Gears & Grimoires Guide (default key: ')")))
+            .tooltip(net.minecraft.client.gui.components.Tooltip.create(Component.literal("Brass & Arcana Guide (default key: ')")))
             .build());
       }
     }

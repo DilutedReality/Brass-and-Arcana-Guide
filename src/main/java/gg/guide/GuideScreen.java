@@ -39,7 +39,7 @@ public class GuideScreen extends Screen {
   private int left, top, bottom, listW, listTop, textX, textW, textTop;
 
   public GuideScreen(Screen parent) {
-    super(Component.literal("Gears & Grimoires Guide"));
+    super(Component.literal("Brass & Arcana Guide"));
     this.parent = parent;
   }
 
