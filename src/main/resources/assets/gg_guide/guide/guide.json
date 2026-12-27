@@ -21,8 +21,8 @@
         "- JEI (the item list beside your inventory): hover an item, press R for how to make it, U for what it is used in.",
         "- Create, Aeronautics and sailing blocks: hover the item and hold W to watch a Ponder scene that shows exactly how it works.",
         "- Jade: look at a block or mob and the box at the top of the screen says what it is and which mod it is from.",
-        "?!trickster - Some mods have their own book: Tinkers (Materials and You) and Ars Nouveau (Worn Notebook). Find them in JEI.",
-        "?trickster - Some mods have their own book: Tinkers (Materials and You), Ars Nouveau (Worn Notebook), Trickster. Find them in JEI.",
+        "?!trickster - Some mods have their own book: Tinkers (Materials and You) and Ars Nouveau (Tattered Tome). Find them in JEI.",
+        "?trickster - Some mods have their own book: Tinkers (Materials and You), Ars Nouveau (Tattered Tome), Trickster. Find them in JEI.",
         "- This guide: press ' (apostrophe) anywhere, or the ✦ Guide button in the pause menu."
       ],
       "see": ["progression", "keys", "pack-changes"]
@@ -41,7 +41,7 @@
         "- Tinkers: Part Builder and Tinker Station for flint/stone tools, then build a Smeltery for metal tools.",
         "# 3. Brass and magic",
         "- Create brass (copper + zinc in a heated mixer) unlocks funnels, tunnels, mechanical arms and trains.",
-        "- Ars Nouveau: Worn Notebook, Novice Spell Book, then Source gems and a Scribe's Table to learn new glyphs.",
+        "- Ars Nouveau: Tattered Tome, Novice Spell Book, then Source gems and a Scribe's Table to learn new glyphs.",
         "# 4. Take to the air and sea",
         "- A small hot air balloon or a sailboat. Learn lift, thrust and wind before building big.",
         "- Arm your craft with Big Cannons, Ars spell turrets or a mounted potato cannon.",
@@ -69,7 +69,7 @@
         "- - (minus): Tinkers helmet ability. I: Tinkers leggings ability.",
         "# Movement & camera",
         "- ParCool: N crawl, R dodge / roll / wall-run (depends on what you are doing), hold right-click to grab ledges. Fast run uses your sprint key. Ctrl + P turns ParCool on/off, Alt + P opens its settings.",
-        "- Right Alt: free look. Home: swap shoulder. F12: shoulder camera on/off.",
+        "- Right Alt: free look. Home: camera over the right shoulder, the left shoulder or from above.",
         "- On a Create seat: F4 third person, Alt + [ and Alt + ] zoom.",
         "# Siege machines (while riding one)",
         "- F: fire or use the machine. I: the machine's inventory (ammo). Space: climb a siege ladder. Shift: get off.",
@@ -134,7 +134,7 @@
         "- Create: Interiors: chairs, sofas and seats that fit Create's style - and you can sit on them while a train or ship moves.",
         "- Create: Dragons Plus: more fan processing (dyeing with liquid dye, ending with dragon's breath) and extra fluid tools.",
         "- Create Slice & Dice: a machine that uses knives and cooking to automate Farmer's Delight recipes.",
-        "- Create: Deco: industrial building blocks - metal bricks, sheet-metal walls, windows, bars, doors, catwalks, lamps, hull blocks and supports in andesite, brass, copper, zinc and industrial iron. Craft Create's Industrial Iron Block into 9 industrial iron ingots. Many ship and train schematics use these blocks.",
+        "- Create: Deco: industrial building blocks - coloured bricks, plus sheet metal, windows, bars, doors, catwalks, lamps, train hulls and supports in andesite, brass, copper, zinc and industrial iron. Craft Create's Block of Industrial Iron into 9 industrial iron ingots. Many ship and train schematics use these blocks.",
         "Every add-on block has JEI recipes (R) and most have Ponder scenes (hold W)."
       ],
       "see": ["create-basics", "big-cannons", "farmers-delight"]
@@ -147,8 +147,8 @@
         "# Building a cannon",
         "- A cannon is a line of parts: a breech or end at the back, a chamber, then barrels. Longer barrels and more powder = longer range.",
         "- Parts come in cast iron, bronze, steel and nethersteel - stronger metals take more powder before they burst.",
-        "- Simple parts are cast: build a Cannon Cast in a basin foundry and pour molten metal. Strong steel cannons are built up with a Cannon Builder and bored out with a Cannon Drill.",
-        "- Put the cannon on a Cannon Mount and power the mount with rotation to aim. End switches to pitch mode.",
+        "- Parts are cast: melt metal in a heated basin with a Basin Foundry Lid, pour it into a Cannon Cast, then spin barrels and chambers on a Mechanical Bearing and bore them out with a Cannon Drill (it needs water and at least the same speed as the bearing). Strong steel cannons are put together from bored layers with a Cannon Builder, then heated by a fan blowing through lava.",
+        "- Put the cannon on a Cannon Mount and power the mount with rotation to aim. On a Cannon Carriage (the mount you can drive), hold End and use the forward and backward keys to set the pitch.",
         "# Loading and firing",
         "- Load Powder Charges first, then a projectile (solid shot, AP shell, HE shell, grapeshot, fluid shell...).",
         "- Fire with a redstone signal to the mount.",
@@ -173,7 +173,7 @@
         "- More bogey styles, smokestacks, couplers, semaphores and track switches.",
         "- Conductors: little helpers that can ride trains and flip switches.",
         "# Physics trains (Loconautics)",
-        "- Every train car is a real physics body, like an airship: it has weight and momentum, can bump into things, and can derail if it hits an obstacle or takes a curve badly.",
+        "- Choose \"Assemble as Sable Train\" at the station and every car is a real physics body, like an airship: it has weight and momentum, can bump into things, and can derail if it hits another train hard or runs off the end of the track. To drive it, the locomotive needs a Bearing Axle and a Transmission on its bogey, rotation to power them, and an Analog Controller.",
         "- Trains can cross portals and carry other physics builds (even a small airship on a flatcar).",
         "- Loconautics is a new beta mod - if a train does something strange, note what happened and where.",
         "Hold W over train parts for step-by-step Ponder scenes."
@@ -212,6 +212,7 @@
         "- Wooden and Andesite Propellers are ready-made. Smart Propellers tilt to try to face up.",
         "- Gyroscopic Propeller Bearings keep the propeller upright - use them for helicopters and to steady top-heavy ships.",
         "- Propellers push less the higher you go (thinner air) and the faster you already fly.",
+        "?ssrd - You can see ships from up to 2048 blocks away. A ship with nobody near it is paused: it stays where it is, and nothing on it runs until somebody comes near.",
         "Start small and light. Hold W over every Aeronautics block for its Ponder scene."
       ],
       "see": ["airship-controls", "wind", "sailing", "big-cannons"]
@@ -260,7 +261,7 @@
         "- Flags show wind direction. The Captain's Hat works like Engineer's Goggles.",
         "# Wind power on land",
         "- Windcatcher canvas can drive a ship or make rotation for Create machines.",
-        "- Cotton grows from Cotton Seeds - it loves a warm summer and does badly in the cold.",
+        "- Cotton grows from Cotton Seeds, equally well in every season.",
         "Hold W over each part for Ponder scenes."
       ],
       "see": ["wind", "airships", "sea"]
@@ -291,8 +292,8 @@
         "- Ships, boats, floating items and swimmers all ride the same waves you see. Near the shore, waves steepen and break as surf.",
         "- Tides rise and fall by up to about a block (most at spring tide). Mind your docks.",
         "# Currents (Sable Waves)",
-        "- Big slow ocean currents circle whole seas, rip currents pull away from beaches, and tidal currents rush through narrow channels.",
-        "- Riding a current saves time; fighting one costs speed. The Current Locator points out the nearest current.",
+        "- Big slow ocean currents circle whole seas, and rip currents pull away from beaches.",
+        "- Riding a current saves time; fighting one costs speed. Place a Current Locator near you to see the current around you: arrows in the water, and its speed and direction on your screen.",
         "- Anchors stop your ship drifting with the current while you're away.",
         "# Maelstroms",
         "- Rare whirlpools at sea that drag in ships, boats, items and swimmers. You get a warning when one forms - steer wide.",
@@ -315,8 +316,8 @@
         "- Air: an Electrolyzer and Oxygen Diffuser keep a sealed sub breathable. A Decompression Chamber is an airlock - flood it before opening the outer door deep down.",
         "- Sonar, a Pressure Barometer and the Onboard Computer help you navigate. Underwater Mines and the Arresting Hook (with Steel Cable) are for naval fights and docking.",
         "# Diving yourself (Crush Depth)",
-        "- Pressure hurts swimmers too: the bar above your hotbar shows your depth. Without protection it starts to hurt past about 120 m.",
-        "- The full Copper Diving Suit holds out to 280 m. A Copper Backtank in your inventory gives you air. Wear a Fathometer for floor and current readings.",
+        "- Pressure hurts swimmers too: the bar above your hotbar shows your depth. Without protection it starts to hurt past 50 m.",
+        "- The full Copper Diving Suit (Copper Diving Helmet and Boots, Diving Chestplate and Leggings) holds out to 280 m, and a Copper Backtank in your inventory gives you air. A helmet, a worn backtank and boots hold out to about 120 m. Wear a Fathometer for floor and current readings.",
         "- Come up slowly - rising too fast gives you the bends.",
         "# The Abyss",
         "- Deep Seas also adds The Abyss: a dark, hot deep-sea dimension with geothermal vents, burning sand and strange creatures like giant isopods and pelican eels. Go well equipped.",
@@ -367,7 +368,7 @@
         "- Make Patterns, then use the Part Builder: pattern + material (wood, stone, flint, bone...) = a tool part.",
         "- Put the parts in a Tinker Station to assemble the tool. A Tinker's Anvil can build bigger tools.",
         "# Upgrading",
-        "- Tools have modifier slots. Add items in the Tinker Station: for example redstone for mining speed, lapis for luck, quartz for sharpness.",
+        "- Tools have modifier slots. Add items in the Tinker Station: for example redstone for mining speed or quartz for sharpness. Luck takes 2 lapis blocks, 2 copper ingots and a cornflower, and uses an ability slot.",
         "- Tinkers tools never vanish - at 0 durability they just stop working until you repair them with their material in the Tinker Station.",
         "- Swap parts later as you find better materials - the modifiers stay.",
         "# Metal tools",
@@ -384,13 +385,13 @@
         "# Small start: the Melter",
         "- A Seared Melter on a heater melts a little metal at a time. Good for your first casts.",
         "# The Smeltery",
-        "- Build a hollow ring of Seared Bricks with a Smeltery Controller in the wall, a Seared Fuel Tank with lava, and a Seared Drain.",
+        "- Build a floor of Seared Bricks with walls around it (no roof needed). Put a Smeltery Controller, a Seared Fuel Tank with lava and a Seared Drain in the walls.",
         "- Throw ores and metal in - it melts several at once.",
         "- Put a Faucet on the drain and a Casting Table (for parts and ingots) or Casting Basin (for blocks) below it.",
         "# Casts",
         "- Pour gold over any tool part on a Casting Table to make a reusable gold cast of that shape, or use one-time sand casts.",
         "# Alloys",
-        "- Different molten metals in the same smeltery mix into alloys automatically (bronze, rose gold, manyullyn...).",
+        "- Different molten metals in the same smeltery mix into alloys automatically (brass, rose gold, manyullyn...).",
         "# The Foundry",
         "- Made from Scorched Bricks (Nether grout). It gives bonus byproduct metals when melting ores. See \"Fantastic Foundry\" in JEI."
       ],
@@ -419,7 +420,7 @@
         "# Traits",
         "- Black Steel - diamond tier. Tool: Stalwart. Armor: Knockback Resistance.",
         "- Ancient Metal - diamond tier. Tool: Dwarven (faster the deeper you are). Armor: Depth Protection.",
-        "- Witherite - netherite tier. Tool: Necrotic (heals you as you hit). Armor: Vital Protection.",
+        "- Witherite - netherite tier. Tool: Lifesteal (critical hits heal you). Armor: Vital Protection.",
         "- Ignitium - netherite tier. Tool: Fiery + Scorching (sets targets on fire, then hits burning targets harder). Armor: Fire Protection II + Fireborn (you never burn, and attackers catch fire).",
         "- Cursium - netherite tier. Tool: Lacerating (bleeding). Armor: Magic Protection.",
         "- Enderite - netherite tier. Tool: Enderference (stops enemies teleporting). Armor: Ender Dodging.",
@@ -454,7 +455,7 @@
         "- Earth slime islands sit on the ocean.",
         "- Clay islands appear over oceans, beaches and mountains.",
         "- Blood islands are in the Nether, ender slime islands in the End.",
-        "Each island has slime trees, slimy grass and its own slimes. Bring back saplings and seeds and grow slime trees at your base for slime balls and congealed slime.",
+        "Each slime island has slime trees, slimy grass and its own slimes (clay islands have normal trees and terracubes). Bring back saplings and seeds and grow slime trees at your base for slime balls and congealed slime.",
         "- Underground slime geodes give slime crystals, and normal green slimes still spawn.",
         "Islands are rare - expect to travel a good way between them. They only appear in newly generated land, so explore away from where you've already been."
       ],
@@ -463,7 +464,7 @@
 
     {
       "id": "ars-basics", "category": "magic", "title": "Ars Nouveau: Getting Started",
-      "keywords": ["ars", "ars nouveau", "magic", "spell", "glyph", "source", "scribe", "scribes table", "spellbook", "spell book", "mana", "worn notebook", "imbuement", "sourcelink", "apparatus", "ritual"],
+      "keywords": ["ars", "ars nouveau", "magic", "spell", "glyph", "source", "scribe", "scribes table", "spellbook", "spell book", "mana", "worn notebook", "tattered tome", "imbuement", "sourcelink", "apparatus", "ritual"],
       "text": [
         "Ars Nouveau lets you design your own spells. A spell is a Form, then Effects, then Augments that change them.",
         "- Form: how it is cast - Projectile, Touch, Self, Underfoot, Orbit...",
@@ -471,15 +472,15 @@
         "- Augments: tweaks - Amplify (stronger), AOE (wider), Extend Time, Split...",
         "Example: Projectile + Harm + Amplify = a stronger magic bolt.",
         "# Getting started",
-        "- Craft the Worn Notebook (Ars' own guide) and a Novice Spell Book. Press C to make spells, V for the spell wheel.",
+        "- Craft the Tattered Tome (Ars' own guide) and a Novice Spell Book. Press C to make spells, V for the spell wheel.",
         "- Source is magic energy stored in Source Jars. Sourcelinks make it: Volcanic (burning fuel), Agronomic (plants growing), Mycelial (food), Vitalic (animals) and Alchemical (potions).",
         "- The Imbuement Chamber uses Source to turn amethyst into Source Gems - the main Ars crafting material.",
         "- Scribe's Table: unlock new glyphs. Enchanting Apparatus + Arcane Pedestals: craft magic gear and better spell books.",
         "- Mage armor raises your mana and mana regen.",
         "# Helpers",
-        "- Starbuncles move items between chests. Drygmys collect drops from nearby mobs. Whirlisprigs speed up and harvest crops. Wixies craft and brew for you.",
+        "- Starbuncles move items between chests. Drygmys collect drops from nearby mobs. Whirlisprigs make wood, crops, seeds and flowers of the kinds that grow around their home. Wixies craft and brew for you.",
         "- Rituals (Ritual Brazier + tablets) do big things like changing the weather or summoning.",
-        "The Worn Notebook explains everything in detail."
+        "The Tattered Tome explains everything in detail."
       ],
       "see": ["ars-addons", "ars-create", "trickster"]
     },
@@ -504,7 +505,7 @@
       "text": [
         "- Ars Creo: Starbuncles in a Starbuncle Wheel make rotation for Create. Spell Turrets keep firing while mounted on moving contraptions - magic cannons for your ship.",
         "- Ars Technica: become a Technomancer - glyphs that do Create's work by hand (crush, press, polish...), magical helpers that transform items, and Create-themed tools and armor.",
-        "- Create Ars Compat: a Source-powered burner for heated Create recipes, and Mechanical Arms can use Ars pedestals."
+        "- Create Ars Nouveau Compat: a Millstone grinds Ars Nouveau blocks and charms back into some of their materials."
       ],
       "see": ["ars-basics", "create-basics", "airships"]
     },
@@ -632,16 +633,16 @@
       "keywords": ["farmers delight", "cooking", "cooking pot", "cutting board", "knife", "skillet", "food", "meal", "expanded delight", "stove", "nourishment", "comfort", "hands-on", "stir", "chop"],
       "text": [
         "Farmer's Delight turns food into real cooking.",
-        "- Cooking Pot (on a campfire or stove): soups, stews and meals. Most meals give Nourishment (no hunger loss) or Comfort (healing while resting).",
+        "- Cooking Pot (on a campfire or stove): soups, stews and meals. Most meals give Nourishment (no hunger loss) or Comfort (you heal even when you are hungry).",
         "- Cutting Board: put an item on it and hit it with a knife to slice it - many recipes need sliced ingredients, and some give bonus drops.",
         "- Skillet: fry food fast - and it's a decent weapon.",
         "- Rice, tomatoes, cabbage and onions grow from wild crops you find in the world.",
         "# Add-ons",
         "- Expanded Delight: more crops and foods that fit with the others.",
-        "- Brewin' and Chewin': a Keg ferments drinks (mead, beer, wine...) and makes cheese over time - fill it, wait, then bottle the result.",
+        "- Brewin' and Chewin': a Keg ferments drinks (mead, beer, wine...) and makes cheese over time - fill it, wait, then take drinks out with a Tankard and cheese with Honeycomb (the cheese wheel still has to ripen).",
         "- Miner's Delight: cave cooking - meals made from things you find underground (bat wings, squid, cave plants and more). Look its items up in JEI with @minersdelight.",
         "- Ocean's Delight: seafood dishes made from squid, guardians, fish and other sea creatures.",
-        "- Create Slice & Dice / FD Extended / Central Kitchen: automate cutting and cooking with Create (Central Kitchen lets Create machines run every cooking pot recipe).",
+        "- Create Slice & Dice / Central Kitchen: automate cutting and cooking with Create (with Slice & Dice, a Mechanical Mixer over a heated Basin makes Cooking Pot recipes). FD Extended adds more foods.",
         "# Hands-on cooking (Hands-On Delight)",
         "- The Cooking Pot, Cutting Board and Skillet work right in the world, with no menu screens: put the ingredients in and stir the pot or chop on the board yourself. Friends nearby can see what you are cooking.",
         "- It works for every Farmer's Delight recipe, including Expanded Delight, Brewin' and Chewin' and Miner's Delight. Hoppers and Create automation still work.",
@@ -658,9 +659,9 @@
         "- Cast as normal. When something bites, a short catching minigame appears - follow its prompt to land the fish. Failing lets it get away.",
         "- Different fish live in rivers, oceans, caves, the deep, even lava and the End. Try new places, nights and storms.",
         "# Your gear",
-        "- Angling Table: customise your rod with a Bobber (looks), a Hook and a Line. Better hooks and lines (copper, diamond...) make catches easier.",
+        "- Angling Table: customise your rod with a Bobber (looks), a Hook (changes where, when and what you can catch) and a Line. Better lines (copper, iron, diamond...) make catches easier.",
         "- Bait (and special baits) attracts fish faster and changes what bites.",
-        "- Special rods fish where normal ones can't: the Blazing Fishing Rod and Fiery Hook for lava, the Crystal Fishing Rod and others for rarer spots.",
+        "- Some gear fishes where normal rods can't: the Blazing or Netherite Fishing Rod or a Lavaproof Hook for lava, and the Hook of the Depths for the void.",
         "# Collecting",
         "- The Fishing Journal records every fish you catch, where it lives and how rare it is.",
         "- You sometimes reel in Wooden, Obsidian or Purpur Crates full of loot.",
@@ -687,7 +688,7 @@
         "# Greenhouses",
         "- A glass-covered farm keeps growing out of season.",
         "- Greenhouse Radiator: Boiling Water heats a sealed greenhouse, Cold Water cools it. Make Boiling Water in a Basin over a lit Blaze Burner; Cold Water from water mixed with ice or snow.",
-        "- Grow Lights let crops grow day and night. Infrared Grow Lights also warm the area."
+        "- Grow Lights let crops grow day and night while they get a redstone signal. Infrared Grow Lights also warm the area."
       ],
       "see": ["farmers-delight", "weather"]
     },
@@ -743,7 +744,7 @@
         "- Magnetic Caves: magnets, metal and robots. Primordial Caves: dinosaurs and jungle.",
         "- Toxic Caves: radiation and dangerous waste. Abyssal Chasm: deep, dark underwater caves.",
         "- Forlorn Hollows: creepy darkness. Candy Cavity: everything is sweets.",
-        "Find them with cave maps sold by cartographer villagers. \\ (backslash) uses special Alex's Caves abilities."
+        "Find them with Cave Biome Maps. Cartographers and wandering traders sell maps to Underground Cabins: turn a Cave Tablet from there into a Cave Codex at a Spelunkery Table, then craft it with 8 paper. \\ (backslash) uses special Alex's Caves abilities."
       ],
       "see": ["biomes"]
     },
@@ -767,7 +768,7 @@
       "keywords": ["backpack", "upgrade", "potion jar", "enchanter", "ars", "sophisticated", "witherite", "ancient metal", "source"],
       "text": [
         "Ars Nouveau adds backpack upgrades:",
-        "- Source upgrades: store Source in your backpack and feed it to your spells.",
+        "- Source upgrades: store Source in your backpack and make it there from crops, food, fuel, potions or mob drops. It feeds the Enchanter's Upgrade, and Ars devices nearby while the backpack is placed.",
         "- Potion Jar Upgrade (keeps potion effects going): needs a Witherite Ingot in this pack.",
         "- Enchanter's Upgrade (repairs enchanted gear with Source): needs an Ancient Metal Ingot in this pack.",
         "The last two were too strong for a gold ingot, so they cost boss metal."
@@ -789,7 +790,7 @@
       "keywords": ["jei", "recipe", "recipes", "uses", "jade", "polymorph", "conflict", "appleskin", "mouse tweaks", "carry on", "tooltip", "search", "almost unified", "unify", "duplicate"],
       "text": [
         "- JEI: item list beside your inventory. R = recipes, U = uses. Search a mod's items with @modname, for example @create.",
-        "- Just Enough Resources (inside JEI): press R on an ore to see which heights it spawns at, or U on a mob drop to see which mob drops it and how often.",
+        "- Just Enough Resources (inside JEI): press R on an ore to see which heights it spawns at, or R on a mob drop to see which mob drops it and how often.",
         "- Saw (Universal Sawmill): cuts logs and planks into any wooden block (stairs, slabs, fences...) with less waste than crafting.",
         "- Jade: shows what you are looking at, its health or progress, and which mod it is from.",
         "- Polymorph: if one recipe can make two different items, a button lets you pick which one.",

@@ -22,7 +22,7 @@ The pages are read from `assets/gg_guide/guide/guide.json`, so a resource pack c
 
 In `text`, a line starting with `# ` is a heading, `- ` is a bullet, and `> Label | https://...` is a web link. An empty line is a gap. Put `?modid ` in front of a line to show it only when that mod is installed, or `?!modid ` to show it only when it isn't.
 
-The key layout is made for the Brass & Arcana modpack and its sister pack. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
+The key layout is made for the Brass & Arcana modpacks. In another pack it gives new default keys to the mods on its list that are installed, for example Quark, Mekanism, PneumaticCraft and TACZ. Keys you changed stay yours. It also leaves Minecraft's Save and Load Hotbar Activator keys and Iris' Reload Shaders key without a key.
 
 ## Requirements
 - Minecraft 1.21.1 with NeoForge 21.1.
@@ -30,7 +30,7 @@ The key layout is made for the Brass & Arcana modpack and its sister pack. In an
 - No other mod is required.
 
 ## Tested with
-NeoForge 21.1.265, with no other mods and with the whole Brass & Arcana pack.
+NeoForge 21.1.265 and 21.1.268, with no other mods and with the whole Brass & Arcana pack.
 
 ## Credits
 Made for the Brass & Arcana modpack. MIT licence.
