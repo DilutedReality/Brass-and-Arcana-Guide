@@ -5,7 +5,7 @@ issueTrackerURL = "https://github.com/DilutedReality/Brass-and-Arcana-Guide/issu
 
 [[mods]]
 modId = "gg_guide"
-version = "1.0.15"
+version = "1.0.16"
 displayName = "Brass & Arcana: Guide"
 logoFile = "logo.png"
 displayURL = "https://github.com/DilutedReality/Brass-and-Arcana-Guide"

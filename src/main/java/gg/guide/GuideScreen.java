@@ -197,7 +197,9 @@ public class GuideScreen extends Screen {
       GuideData.Category c = data.categoryById.get(selected.category());
       if (c != null) {
         int w = font.width(selected.title());
-        g.drawString(font, "  — " + c.name(), textX + w, textTop, 0xFF000000 | c.color(), false);
+        String cat = "  — " + c.name();
+        // left out when it would run over the edge; the list on the left shows the category too
+        if (w + font.width(cat) <= textW) g.drawString(font, cat, textX + w, textTop, 0xFF000000 | c.color(), false);
       }
       g.fill(textX, textTop + 11, textX + textW, textTop + 12, C_BORDER);
     }

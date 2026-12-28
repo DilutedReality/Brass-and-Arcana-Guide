@@ -12,7 +12,7 @@ Brass & Arcana has over 200 mods. This guide puts what a player needs to know in
 - **Only pages for mods you have:** a page about a mod the game doesn't have is left out, together with its search words and links. Without Trickster, for example, its two pages don't show.
 - **Open it anywhere:** press ' (apostrophe), or use the Guide button in the pause menu. The key can be changed in Controls.
 - **See also:** each page links to related pages. The Trickster page also links to that mod's GitHub and Discord; a web link opens only after the game asks you.
-- **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once; a key you change later stays yours. A few rarely used keys are left without a key, among them Minecraft's Save and Load Hotbar Activator (C and X, creative mode) and Iris' Reload Shaders. Set them again in Controls if you use them; while the Guide is installed, Reset in Controls brings back this layout.
+- **One key layout for the pack:** it gives many of the pack's mods new default keys, so they don't fight over the same key. Only keys you never changed are moved, and only once (again if `options.txt` was deleted or replaced); a key you change later stays yours. A few rarely used keys are left without a key, among them Minecraft's Save and Load Hotbar Activator (C and X, creative mode) and Iris' Reload Shaders. Set them again in Controls if you use them; while the Guide is installed, Reset in Controls brings back this layout.
 - **Siege machines keep their keys:** while you ride a Medieval Siege Machines machine, F and I go to the machine only. Before, firing or opening it also swapped your hands or used Tinkers' leggings.
 
 ## For other modpacks
@@ -59,7 +59,7 @@ The mod's code is in `src/main/java/gg/guide`:
 - `GuideClient`: the Open Guide key and the Guide button in the pause menu.
 - `GuideData`: reads `assets/gg_guide/guide/guide.json` through the game's resources, so a resource pack can replace it, and searches it.
 - `GuideScreen`: the screen, with the search box and topic list on the left and the page on the right.
-- `KeybindDefaults`: the pack's key layout. It sets new default keys for the listed mods and moves each key once, only if the player never changed it. Moved keys are remembered in `config/gg_compat_fixes-keybinds.txt`.
+- `KeybindDefaults`: the pack's key layout. It sets new default keys for the listed mods and moves each key once, and again when `options.txt` was deleted or replaced, only if the player never changed it. Moved keys are remembered in `config/gg_compat_fixes-keybinds.txt`.
 - `SiegeMountKeys`: while riding a Medieval Siege Machines machine, F and I go to the machine only.
 
 The pages are in `src/main/resources/assets/gg_guide/guide/guide.json`.

@@ -19,7 +19,7 @@ import java.util.*;
 /**
  * Pack-wide key layout so mods do not fight over the same keys.
  * - Every launch: changes each listed mod's DEFAULT key, so "Reset" in Controls gives the pack layout.
- * - Once per key: if the player never changed that key, moves it to the new default.
+ * - Once per key, and again when options.txt was reset: if the player never changed that key, moves it to the new default.
  *   Keys the player already customised are left alone. Applied keys are remembered in
  *   config/gg_compat_fixes-keybinds.txt so a later manual change is never overwritten.
  */
@@ -106,6 +106,28 @@ public final class KeybindDefaults {
     LAYOUT.put("key.coasters_immersion.hands_up", "alt+key.keyboard.l");
   }
 
+  /**
+   * The keys the player's options.txt had a line for when the game started; null if that could not be read. The game
+   * writes a line for every key it knows, so a key without one was never the player's choice (options.txt was deleted,
+   * or a modpack replaced it) and gets the pack's layout, also when it had it before. Read while the mods are being
+   * set up, before anything saves the file again.
+   */
+  private static final Set<String> SAVED = savedKeys();
+
+  private static Set<String> savedKeys() {
+    try {
+      Path options = FMLPaths.GAMEDIR.get().resolve("options.txt");
+      Set<String> keys = new HashSet<>();
+      if (Files.exists(options)) for (String line : new String(Files.readAllBytes(options), StandardCharsets.UTF_8).split("\n")) {
+        int end = line.indexOf(':');
+        if (line.startsWith("key_") && end > 4) keys.add(line.substring(4, end));
+      }
+      return keys;
+    } catch (Exception e) {
+      return null;
+    }
+  }
+
   private static boolean done;
 
   @SubscribeEvent
@@ -152,7 +174,7 @@ public final class KeybindDefaults {
       boolean plainBefore = km.getKeyModifier() == KeyModifier.NONE;
       defaultField.set(km, newKey);
       defaultModifierField.set(km, newModifier);
-      if (!applied.contains(km.getName())) {
+      if (!applied.contains(km.getName()) || (SAVED != null && !SAVED.contains(km.getName()))) {
         if (untouched && plainBefore) {
           km.setKeyModifierAndCode(newModifier, newKey);
           changedKeys = true;
